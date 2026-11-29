@@ -12,59 +12,59 @@
   ],
   "stats": {
     "passing_tds": {
-      "val_mae": 0.8286097493805922,
-      "val_median_ae": 0.8223613692868571,
-      "coverage_80": 0.8694404591104734,
+      "val_mae": 0.8201066006916885,
+      "val_median_ae": 0.7720397786654186,
+      "coverage_80": 0.8651362984218077,
       "train_size": 3925,
       "val_size": 697,
       "n_features": 33
     },
     "passing_yards": {
-      "val_mae": 66.77038297885443,
-      "val_median_ae": 55.45264184081222,
-      "coverage_80": 0.7374461979913917,
+      "val_mae": 66.71236718795485,
+      "val_median_ae": 54.512340807531984,
+      "coverage_80": 0.7345767575322812,
       "train_size": 3925,
       "val_size": 697,
       "n_features": 33
     },
     "receiving_yards": {
-      "val_mae": 15.543967848731336,
-      "val_median_ae": 9.422204896606564,
-      "coverage_80": 0.7988036976617727,
-      "train_size": 32165,
-      "val_size": 5517,
+      "val_mae": 15.522630210495363,
+      "val_median_ae": 9.320481661852517,
+      "coverage_80": 0.8415626695604992,
+      "train_size": 32174,
+      "val_size": 5529,
       "n_features": 41
     },
     "receptions": {
-      "val_mae": 1.230738921964504,
-      "val_median_ae": 0.977152550830876,
-      "coverage_80": 0.818742069965561,
-      "train_size": 32165,
-      "val_size": 5517,
+      "val_mae": 1.2299371192577122,
+      "val_median_ae": 0.9766684336127641,
+      "coverage_80": 0.835413275456683,
+      "train_size": 32174,
+      "val_size": 5529,
       "n_features": 41
     },
     "rushing_tds": {
-      "val_mae": 0.24886728604425462,
+      "val_mae": 0.24735137007389163,
       "val_median_ae": 0.0,
-      "coverage_80": 0.8975155279503105,
-      "train_size": 9290,
-      "val_size": 1610,
+      "coverage_80": 0.9027093596059114,
+      "train_size": 9323,
+      "val_size": 1624,
       "n_features": 41
     },
     "rushing_yards": {
-      "val_mae": 8.472540092215722,
-      "val_median_ae": 0.639647540161539,
-      "coverage_80": 0.8060336100425187,
-      "train_size": 28784,
-      "val_size": 4939,
+      "val_mae": 8.436504928751196,
+      "val_median_ae": 0.6497003452573612,
+      "coverage_80": 0.8301353261967279,
+      "train_size": 28792,
+      "val_size": 4951,
       "n_features": 41
     },
     "touches": {
-      "val_mae": 2.03695957624611,
-      "val_median_ae": 1.2205950827700864,
-      "coverage_80": 0.7555519794013518,
-      "train_size": 36090,
-      "val_size": 6214,
+      "val_mae": 2.03468388688755,
+      "val_median_ae": 1.2178280416110758,
+      "coverage_80": 0.7696755541278509,
+      "train_size": 36099,
+      "val_size": 6226,
       "n_features": 42
     }
   }

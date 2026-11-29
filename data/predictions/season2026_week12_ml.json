@@ -1,13 +1,13 @@
 {
   "season": 2026,
   "week": 12,
-  "generated_at_utc": "2026-11-25T01:17:56.924265+00:00",
-  "generated_at_pt": "2026-11-24 17:17:56 PST (PT)",
+  "generated_at_utc": "2026-11-29T23:01:05.097224+00:00",
+  "generated_at_pt": "2026-11-29 15:01:05 PST (PT)",
   "predictions_locked": true,
-  "locked_at": "2026-11-25T01:17:56.926649+00:00",
+  "locked_at": "2026-11-29T23:01:05.099533+00:00",
   "model_type": "LightGBM_quantile_regression",
-  "row_count": 1021,
-  "player_count": 255,
+  "row_count": 988,
+  "player_count": 248,
   "include_bench": false,
-  "locked_at_pt": "2026-11-24 17:17:56 PST (PT)"
+  "locked_at_pt": "2026-11-29 15:01:05 PST (PT)"
 }

@@ -36,7 +36,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0026300",
@@ -56,13 +56,13 @@
     "player_display_name": "Matthew Stafford",
     "position": "QB",
     "team": "LA",
-    "passing_yards": 262.3,
-    "rushing_yards": 1.7,
+    "passing_yards": 251.2,
+    "rushing_yards": 1.5,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
-    "carries": 1.7,
-    "games_played": 10
+    "carries": 1.6,
+    "games_played": 11
   },
   {
     "player_id": "00-0027114",
@@ -75,7 +75,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0027857",
@@ -114,7 +114,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0027969",
@@ -127,7 +127,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0027973",
@@ -212,13 +212,13 @@
     "player_display_name": "Kirk Cousins",
     "position": "QB",
     "team": "MIN",
-    "passing_yards": 221.0,
-    "rushing_yards": 5.5,
+    "passing_yards": 209.3,
+    "rushing_yards": 3.0,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
-    "carries": 2.0,
-    "games_played": 2
+    "carries": 3.0,
+    "games_played": 3
   },
   {
     "player_id": "00-0029606",
@@ -231,7 +231,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0029607",
@@ -244,7 +244,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 11
+    "games_played": 12
   },
   {
     "player_id": "00-0029692",
@@ -257,7 +257,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0029714",
@@ -283,7 +283,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0029892",
@@ -305,11 +305,11 @@
     "team": "PHI",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 7.3,
-    "receptions": 1.0,
-    "targets": 2.7,
+    "receiving_yards": 5.5,
+    "receptions": 0.8,
+    "targets": 2.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0030070",
@@ -396,11 +396,11 @@
     "team": "KC",
     "passing_yards": 0.0,
     "rushing_yards": 0.1,
-    "receiving_yards": 58.6,
+    "receiving_yards": 59.7,
     "receptions": 4.1,
-    "targets": 5.7,
+    "targets": 5.8,
     "carries": 0.1,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0030561",
@@ -420,13 +420,13 @@
     "player_display_name": "Geno Smith",
     "position": "QB",
     "team": "NYJ",
-    "passing_yards": 218.4,
-    "rushing_yards": 5.3,
+    "passing_yards": 220.4,
+    "rushing_yards": 4.7,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
-    "carries": 2.3,
-    "games_played": 11
+    "carries": 2.2,
+    "games_played": 12
   },
   {
     "player_id": "00-0030615",
@@ -491,7 +491,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0031203",
@@ -504,7 +504,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0031235",
@@ -582,7 +582,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0031364",
@@ -595,7 +595,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0031381",
@@ -621,7 +621,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0031408",
@@ -680,13 +680,13 @@
     "player_display_name": "Jameis Winston",
     "position": "QB",
     "team": "NYG",
-    "passing_yards": 114.2,
-    "rushing_yards": 7.4,
+    "passing_yards": 102.8,
+    "rushing_yards": 6.9,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
-    "carries": 2.6,
-    "games_played": 9
+    "carries": 2.5,
+    "games_played": 10
   },
   {
     "player_id": "00-0031550",
@@ -725,7 +725,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0031583",
@@ -738,7 +738,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0031588",
@@ -786,11 +786,11 @@
     "team": "DET",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 1.0,
+    "receiving_yards": 0.8,
     "receptions": 0.2,
     "targets": 0.2,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0031898",
@@ -803,7 +803,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0031933",
@@ -889,12 +889,12 @@
     "position": "RB",
     "team": "JAX",
     "passing_yards": 0.0,
-    "rushing_yards": 9.8,
-    "receiving_yards": 0.2,
-    "receptions": 0.2,
-    "targets": 0.3,
-    "carries": 2.6,
-    "games_played": 9
+    "rushing_yards": 13.1,
+    "receiving_yards": 2.4,
+    "receptions": 0.4,
+    "targets": 0.5,
+    "carries": 3.1,
+    "games_played": 10
   },
   {
     "player_id": "00-0032146",
@@ -920,7 +920,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0032228",
@@ -1079,6 +1079,19 @@
     "games_played": 6
   },
   {
+    "player_id": "00-0032412",
+    "player_display_name": "Dean Lowry",
+    "position": "DE",
+    "team": "NYG",
+    "passing_yards": 0.0,
+    "rushing_yards": 0.0,
+    "receiving_yards": 0.0,
+    "receptions": 0.0,
+    "targets": 0.0,
+    "carries": 0.0,
+    "games_played": 1
+  },
+  {
     "player_id": "00-0032415",
     "player_display_name": "Matthew Judon",
     "position": "OLB",
@@ -1102,7 +1115,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0032445",
@@ -1123,12 +1136,12 @@
     "position": "WR",
     "team": "CHI",
     "passing_yards": 0.0,
-    "rushing_yards": 3.7,
-    "receiving_yards": 30.4,
+    "rushing_yards": 3.4,
+    "receiving_yards": 29.5,
     "receptions": 3.3,
     "targets": 4.5,
     "carries": 0.2,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0032497",
@@ -1154,7 +1167,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0032580",
@@ -1193,7 +1206,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0032753",
@@ -1219,7 +1232,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0032762",
@@ -1232,20 +1245,20 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0032764",
     "player_display_name": "Derrick Henry",
     "position": "RB",
     "team": "BAL",
-    "passing_yards": -0.3,
-    "rushing_yards": 72.1,
-    "receiving_yards": 9.3,
-    "receptions": 1.9,
+    "passing_yards": -0.2,
+    "rushing_yards": 73.0,
+    "receiving_yards": 8.8,
+    "receptions": 1.8,
     "targets": 2.2,
-    "carries": 18.0,
-    "games_played": 11
+    "carries": 18.2,
+    "games_played": 12
   },
   {
     "player_id": "00-0032775",
@@ -1319,11 +1332,11 @@
     "team": "IND",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 21.7,
+    "receiving_yards": 20.9,
     "receptions": 1.7,
     "targets": 3.0,
     "carries": 0.0,
-    "games_played": 11
+    "games_played": 12
   },
   {
     "player_id": "00-0032954",
@@ -1349,7 +1362,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 6
+    "games_played": 7
   },
   {
     "player_id": "00-0033038",
@@ -1401,7 +1414,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0033066",
@@ -1421,13 +1434,13 @@
     "player_display_name": "Dak Prescott",
     "position": "QB",
     "team": "DAL",
-    "passing_yards": 277.2,
-    "rushing_yards": 10.7,
+    "passing_yards": 278.3,
+    "rushing_yards": 11.4,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
-    "carries": 3.0,
-    "games_played": 11
+    "carries": 2.9,
+    "games_played": 12
   },
   {
     "player_id": "00-0033082",
@@ -1473,13 +1486,13 @@
     "player_display_name": "Jared Goff",
     "position": "QB",
     "team": "DET",
-    "passing_yards": 271.6,
-    "rushing_yards": 3.5,
-    "receiving_yards": 0.0,
+    "passing_yards": 275.4,
+    "rushing_yards": 4.1,
+    "receiving_yards": 0.3,
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 2.5,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0033109",
@@ -1501,11 +1514,11 @@
     "team": "LA",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 33.8,
-    "receptions": 3.4,
-    "targets": 4.8,
+    "receiving_yards": 31.8,
+    "receptions": 3.2,
+    "targets": 4.6,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0033119",
@@ -1525,13 +1538,13 @@
     "player_display_name": "Jacoby Brissett",
     "position": "QB",
     "team": "BAL",
-    "passing_yards": 308.0,
-    "rushing_yards": 4.5,
+    "passing_yards": 289.0,
+    "rushing_yards": 4.3,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
-    "carries": 2.0,
-    "games_played": 2
+    "carries": 2.7,
+    "games_played": 3
   },
   {
     "player_id": "00-0033120",
@@ -1544,7 +1557,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 11
+    "games_played": 12
   },
   {
     "player_id": "00-0033131",
@@ -1635,7 +1648,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 11
+    "games_played": 12
   },
   {
     "player_id": "00-0033280",
@@ -1661,7 +1674,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0033288",
@@ -1695,12 +1708,12 @@
     "position": "RB",
     "team": "MIN",
     "passing_yards": 0.0,
-    "rushing_yards": 55.1,
-    "receiving_yards": 11.6,
-    "receptions": 1.8,
-    "targets": 2.4,
-    "carries": 13.4,
-    "games_played": 10
+    "rushing_yards": 53.7,
+    "receiving_yards": 11.5,
+    "receptions": 1.9,
+    "targets": 2.5,
+    "carries": 13.0,
+    "games_played": 11
   },
   {
     "player_id": "00-0033294",
@@ -1726,7 +1739,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0033303",
@@ -1739,7 +1752,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0033307",
@@ -1778,7 +1791,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0033375",
@@ -1787,11 +1800,11 @@
     "team": "NYJ",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 15.3,
-    "receptions": 1.3,
-    "targets": 2.3,
+    "receiving_yards": 11.5,
+    "receptions": 1.0,
+    "targets": 1.8,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0033376",
@@ -1800,11 +1813,11 @@
     "team": "NYG",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 0.5,
-    "receptions": 0.5,
-    "targets": 1.5,
+    "receiving_yards": 2.0,
+    "receptions": 0.7,
+    "targets": 1.3,
     "carries": 0.0,
-    "games_played": 2
+    "games_played": 3
   },
   {
     "player_id": "00-0033381",
@@ -1830,7 +1843,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0033439",
@@ -1869,7 +1882,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0033526",
@@ -1877,12 +1890,12 @@
     "position": "RB",
     "team": "CIN",
     "passing_yards": 0.0,
-    "rushing_yards": 21.9,
-    "receiving_yards": 16.6,
-    "receptions": 1.6,
-    "targets": 1.9,
-    "carries": 5.8,
-    "games_played": 10
+    "rushing_yards": 25.7,
+    "receiving_yards": 15.1,
+    "receptions": 1.5,
+    "targets": 1.7,
+    "carries": 6.5,
+    "games_played": 11
   },
   {
     "player_id": "00-0033537",
@@ -1934,7 +1947,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0033551",
@@ -2051,7 +2064,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0033757",
@@ -2077,7 +2090,20 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
+  },
+  {
+    "player_id": "00-0033793",
+    "player_display_name": "Corey Levin",
+    "position": "G",
+    "team": "ATL",
+    "passing_yards": 0.0,
+    "rushing_yards": 0.0,
+    "receiving_yards": 0.0,
+    "receptions": 0.0,
+    "targets": 0.0,
+    "carries": 0.0,
+    "games_played": 1
   },
   {
     "player_id": "00-0033854",
@@ -2116,7 +2142,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 2
+    "games_played": 3
   },
   {
     "player_id": "00-0033860",
@@ -2155,7 +2181,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 2
+    "games_played": 3
   },
   {
     "player_id": "00-0033870",
@@ -2168,20 +2194,20 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0033873",
     "player_display_name": "Patrick Mahomes",
     "position": "QB",
     "team": "KC",
-    "passing_yards": 270.9,
-    "rushing_yards": 10.0,
+    "passing_yards": 262.1,
+    "rushing_yards": 9.3,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 2.5,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0033876",
@@ -2207,7 +2233,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0033881",
@@ -2216,11 +2242,11 @@
     "team": "DEN",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 24.3,
-    "receptions": 2.3,
-    "targets": 3.8,
+    "receiving_yards": 22.1,
+    "receptions": 2.1,
+    "targets": 3.6,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0033884",
@@ -2259,7 +2285,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0033890",
@@ -2298,7 +2324,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0033906",
@@ -2306,12 +2332,12 @@
     "position": "RB",
     "team": "NO",
     "passing_yards": 0.0,
-    "rushing_yards": 18.0,
-    "receiving_yards": 17.9,
-    "receptions": 3.2,
-    "targets": 4.1,
-    "carries": 5.6,
-    "games_played": 9
+    "rushing_yards": 16.2,
+    "receiving_yards": 17.4,
+    "receptions": 3.0,
+    "targets": 3.9,
+    "carries": 5.0,
+    "games_played": 10
   },
   {
     "player_id": "00-0033907",
@@ -2324,7 +2350,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 2
+    "games_played": 3
   },
   {
     "player_id": "00-0033908",
@@ -2389,7 +2415,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0033935",
@@ -2402,7 +2428,20 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
+  },
+  {
+    "player_id": "00-0033941",
+    "player_display_name": "Rayshawn Jenkins",
+    "position": "DB",
+    "team": "BAL",
+    "passing_yards": 0.0,
+    "rushing_yards": 0.0,
+    "receiving_yards": 0.0,
+    "receptions": 0.0,
+    "targets": 0.0,
+    "carries": 0.0,
+    "games_played": 1
   },
   {
     "player_id": "00-0033941",
@@ -2467,7 +2506,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 11
+    "games_played": 12
   },
   {
     "player_id": "00-0033955",
@@ -2584,7 +2623,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0034161",
@@ -2623,7 +2662,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0034173",
@@ -2671,11 +2710,11 @@
     "team": "DET",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 7.2,
+    "receiving_yards": 7.6,
     "receptions": 0.8,
     "targets": 1.0,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0034272",
@@ -2727,7 +2766,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0034285",
@@ -2827,11 +2866,11 @@
     "team": "DEN",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 26.6,
-    "receptions": 2.5,
-    "targets": 4.8,
+    "receiving_yards": 24.5,
+    "receptions": 2.4,
+    "targets": 5.1,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0034350",
@@ -2853,11 +2892,11 @@
     "team": "PHI",
     "passing_yards": 0.0,
     "rushing_yards": 0.2,
-    "receiving_yards": 43.2,
-    "receptions": 4.0,
-    "targets": 5.2,
+    "receiving_yards": 39.4,
+    "receptions": 3.7,
+    "targets": 4.9,
     "carries": 0.1,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0034355",
@@ -2870,7 +2909,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0034356",
@@ -2896,7 +2935,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0034361",
@@ -2983,11 +3022,11 @@
     "team": "HOU",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 38.6,
-    "receptions": 3.7,
+    "receiving_yards": 37.5,
+    "receptions": 3.6,
     "targets": 5.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0034384",
@@ -3000,7 +3039,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0034386",
@@ -3052,7 +3091,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0034417",
@@ -3091,7 +3130,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0034431",
@@ -3117,7 +3156,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0034446",
@@ -3156,7 +3195,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0034485",
@@ -3169,7 +3208,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 6
+    "games_played": 7
   },
   {
     "player_id": "00-0034487",
@@ -3325,7 +3364,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0034720",
@@ -3364,7 +3403,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 2
+    "games_played": 3
   },
   {
     "player_id": "00-0034753",
@@ -3373,11 +3412,11 @@
     "team": "BAL",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 30.3,
-    "receptions": 3.7,
-    "targets": 4.9,
+    "receiving_yards": 29.4,
+    "receptions": 3.6,
+    "targets": 4.8,
     "carries": 0.2,
-    "games_played": 11
+    "games_played": 12
   },
   {
     "player_id": "00-0034754",
@@ -3423,13 +3462,13 @@
     "player_display_name": "Mason Rudolph",
     "position": "QB",
     "team": "PIT",
-    "passing_yards": 0.7,
-    "rushing_yards": 3.3,
+    "passing_yards": 36.0,
+    "rushing_yards": 2.5,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
-    "carries": 1.3,
-    "games_played": 3
+    "carries": 1.0,
+    "games_played": 4
   },
   {
     "player_id": "00-0034773",
@@ -3458,6 +3497,19 @@
     "games_played": 5
   },
   {
+    "player_id": "00-0034779",
+    "player_display_name": "Ronnie Harrison",
+    "position": "LB",
+    "team": "MIA",
+    "passing_yards": 0.0,
+    "rushing_yards": 0.0,
+    "receiving_yards": 0.0,
+    "receptions": 0.0,
+    "targets": 0.0,
+    "carries": 0.0,
+    "games_played": 1
+  },
+  {
     "player_id": "00-0034782",
     "player_display_name": "Harrison Phillips",
     "position": "DT",
@@ -3481,7 +3533,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0034790",
@@ -3507,7 +3559,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 11
+    "games_played": 12
   },
   {
     "player_id": "00-0034796",
@@ -3546,7 +3598,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0034801",
@@ -3559,7 +3611,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0034805",
@@ -3572,7 +3624,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0034807",
@@ -3624,7 +3676,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 6
+    "games_played": 7
   },
   {
     "player_id": "00-0034827",
@@ -3632,12 +3684,12 @@
     "position": "WR",
     "team": "BUF",
     "passing_yards": 0.0,
-    "rushing_yards": 3.0,
-    "receiving_yards": 58.2,
-    "receptions": 3.9,
+    "rushing_yards": 2.7,
+    "receiving_yards": 53.4,
+    "receptions": 3.7,
     "targets": 6.0,
     "carries": 0.6,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0034829",
@@ -3646,11 +3698,11 @@
     "team": "CIN",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 37.6,
-    "receptions": 2.8,
-    "targets": 3.8,
+    "receiving_yards": 34.9,
+    "receptions": 2.6,
+    "targets": 3.6,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0034832",
@@ -3663,7 +3715,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0034836",
@@ -3676,7 +3728,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0034837",
@@ -3685,11 +3737,11 @@
     "team": "TEN",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 22.7,
-    "receptions": 1.6,
-    "targets": 2.7,
+    "receiving_yards": 21.0,
+    "receptions": 1.5,
+    "targets": 2.5,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0034843",
@@ -3702,7 +3754,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0034844",
@@ -3710,12 +3762,12 @@
     "position": "RB",
     "team": "PHI",
     "passing_yards": 0.0,
-    "rushing_yards": 46.4,
-    "receiving_yards": 5.1,
-    "receptions": 0.9,
-    "targets": 1.4,
-    "carries": 10.8,
-    "games_played": 8
+    "rushing_yards": 42.0,
+    "receiving_yards": 4.6,
+    "receptions": 0.8,
+    "targets": 1.2,
+    "carries": 10.1,
+    "games_played": 9
   },
   {
     "player_id": "00-0034847",
@@ -3728,7 +3780,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0034854",
@@ -3774,13 +3826,13 @@
     "player_display_name": "Josh Allen",
     "position": "QB",
     "team": "BUF",
-    "passing_yards": 252.7,
-    "rushing_yards": 29.0,
+    "passing_yards": 237.1,
+    "rushing_yards": 30.3,
     "receiving_yards": 0.1,
     "receptions": 0.1,
     "targets": 0.1,
     "carries": 6.6,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0034869",
@@ -3806,7 +3858,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 11
+    "games_played": 12
   },
   {
     "player_id": "00-0034941",
@@ -3822,17 +3874,30 @@
     "games_played": 10
   },
   {
+    "player_id": "00-0034951",
+    "player_display_name": "Fred Johnson",
+    "position": "OT",
+    "team": "KC",
+    "passing_yards": 0.0,
+    "rushing_yards": 0.0,
+    "receiving_yards": 0.0,
+    "receptions": 0.0,
+    "targets": 0.0,
+    "carries": 0.0,
+    "games_played": 1
+  },
+  {
     "player_id": "00-0034959",
     "player_display_name": "Andrew Beck",
     "position": "FB",
     "team": "NYJ",
     "passing_yards": 0.0,
-    "rushing_yards": 0.2,
+    "rushing_yards": 0.6,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
-    "carries": 0.3,
-    "games_played": 6
+    "carries": 0.6,
+    "games_played": 7
   },
   {
     "player_id": "00-0034960",
@@ -3841,11 +3906,11 @@
     "team": "JAX",
     "passing_yards": 0.0,
     "rushing_yards": 0.2,
-    "receiving_yards": 49.3,
-    "receptions": 3.3,
-    "targets": 5.3,
+    "receiving_yards": 50.3,
+    "receptions": 3.5,
+    "targets": 5.5,
     "carries": 0.2,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0034967",
@@ -3858,7 +3923,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0034973",
@@ -3892,12 +3957,12 @@
     "position": "RB",
     "team": "BAL",
     "passing_yards": 0.0,
-    "rushing_yards": 28.5,
-    "receiving_yards": 15.6,
+    "rushing_yards": 29.5,
+    "receiving_yards": 16.3,
     "receptions": 2.6,
     "targets": 3.6,
-    "carries": 3.8,
-    "games_played": 11
+    "carries": 4.2,
+    "games_played": 12
   },
   {
     "player_id": "00-0034978",
@@ -3949,7 +4014,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 6
+    "games_played": 7
   },
   {
     "player_id": "00-0035021",
@@ -3957,12 +4022,12 @@
     "position": "WR",
     "team": "IND",
     "passing_yards": 0.0,
-    "rushing_yards": 0.9,
-    "receiving_yards": 20.6,
-    "receptions": 1.0,
-    "targets": 2.1,
-    "carries": 0.3,
-    "games_played": 7
+    "rushing_yards": 0.8,
+    "receiving_yards": 18.0,
+    "receptions": 0.9,
+    "targets": 2.0,
+    "carries": 0.2,
+    "games_played": 8
   },
   {
     "player_id": "00-0035026",
@@ -3975,7 +4040,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0035026",
@@ -3997,11 +4062,11 @@
     "team": "CHI",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 0.0,
-    "receptions": 0.0,
-    "targets": 0.0,
+    "receiving_yards": 15.0,
+    "receptions": 1.0,
+    "targets": 2.0,
     "carries": 0.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0035125",
@@ -4027,7 +4092,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0035144",
@@ -4047,13 +4112,13 @@
     "player_display_name": "Jack Fox",
     "position": "P",
     "team": "DET",
-    "passing_yards": 1.1,
+    "passing_yards": 1.0,
     "rushing_yards": 0.0,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0035166",
@@ -4092,7 +4157,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0035202",
@@ -4114,11 +4179,11 @@
     "team": "ATL",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 4.8,
-    "receptions": 0.9,
-    "targets": 2.2,
+    "receiving_yards": 4.3,
+    "receptions": 0.8,
+    "targets": 2.1,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0035227",
@@ -4153,11 +4218,11 @@
     "team": "MIN",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 42.6,
+    "receiving_yards": 45.6,
     "receptions": 4.6,
     "targets": 5.7,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0035230",
@@ -4170,7 +4235,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0035234",
@@ -4196,7 +4261,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0035237",
@@ -4235,7 +4300,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0035248",
@@ -4248,7 +4313,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0035249",
@@ -4269,12 +4334,12 @@
     "position": "RB",
     "team": "NYG",
     "passing_yards": 0.0,
-    "rushing_yards": 17.0,
-    "receiving_yards": 9.7,
-    "receptions": 1.6,
-    "targets": 1.9,
-    "carries": 5.9,
-    "games_played": 7
+    "rushing_yards": 18.5,
+    "receiving_yards": 8.5,
+    "receptions": 1.4,
+    "targets": 1.8,
+    "carries": 6.1,
+    "games_played": 8
   },
   {
     "player_id": "00-0035253",
@@ -4321,12 +4386,12 @@
     "position": "RB",
     "team": "TEN",
     "passing_yards": 0.0,
-    "rushing_yards": 73.8,
-    "receiving_yards": 13.6,
-    "receptions": 2.2,
-    "targets": 3.1,
-    "carries": 16.3,
-    "games_played": 10
+    "rushing_yards": 73.9,
+    "receiving_yards": 13.9,
+    "receptions": 2.5,
+    "targets": 3.3,
+    "carries": 16.6,
+    "games_played": 11
   },
   {
     "player_id": "00-0035262",
@@ -4339,7 +4404,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0035269",
@@ -4365,7 +4430,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0035276",
@@ -4417,7 +4482,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0035286",
@@ -4456,7 +4521,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0035352",
@@ -4482,7 +4547,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0035358",
@@ -4521,7 +4586,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0035378",
@@ -4547,7 +4612,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0035402",
@@ -4560,7 +4625,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0035406",
@@ -4625,7 +4690,7 @@
     "receptions": 0.0,
     "targets": 0.1,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0035525",
@@ -4638,7 +4703,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0035526",
@@ -4659,12 +4724,12 @@
     "position": "RB",
     "team": "BUF",
     "passing_yards": 0.0,
-    "rushing_yards": 1.6,
-    "receiving_yards": 33.6,
-    "receptions": 3.1,
-    "targets": 3.2,
-    "carries": 1.0,
-    "games_played": 8
+    "rushing_yards": 1.4,
+    "receiving_yards": 31.2,
+    "receptions": 3.0,
+    "targets": 3.1,
+    "carries": 0.9,
+    "games_played": 9
   },
   {
     "player_id": "00-0035544",
@@ -4742,7 +4807,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0035630",
@@ -4764,11 +4829,11 @@
     "team": "CIN",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 12.0,
-    "receptions": 1.8,
-    "targets": 2.0,
+    "receiving_yards": 10.6,
+    "receptions": 1.7,
+    "targets": 1.9,
     "carries": 0.0,
-    "games_played": 6
+    "games_played": 7
   },
   {
     "player_id": "00-0035632",
@@ -4781,7 +4846,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 2
+    "games_played": 3
   },
   {
     "player_id": "00-0035632",
@@ -4820,7 +4885,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0035640",
@@ -4828,12 +4893,12 @@
     "position": "WR",
     "team": "PIT",
     "passing_yards": 0.0,
-    "rushing_yards": 1.1,
-    "receiving_yards": 43.4,
-    "receptions": 3.6,
-    "targets": 7.4,
+    "rushing_yards": 1.0,
+    "receiving_yards": 42.7,
+    "receptions": 3.5,
+    "targets": 7.1,
     "carries": 0.1,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0035642",
@@ -4846,7 +4911,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0035643",
@@ -4859,7 +4924,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0035643",
@@ -4881,11 +4946,11 @@
     "team": "NO",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 12.8,
-    "receptions": 1.6,
-    "targets": 2.7,
+    "receiving_yards": 12.4,
+    "receptions": 1.5,
+    "targets": 2.8,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0035647",
@@ -4898,7 +4963,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0035659",
@@ -4989,7 +5054,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0035674",
@@ -5067,7 +5132,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0035685",
@@ -5075,12 +5140,12 @@
     "position": "RB",
     "team": "HOU",
     "passing_yards": 0.0,
-    "rushing_yards": 40.8,
+    "rushing_yards": 40.0,
     "receiving_yards": 14.0,
     "receptions": 1.7,
-    "targets": 1.8,
+    "targets": 2.0,
     "carries": 13.0,
-    "games_played": 6
+    "games_played": 7
   },
   {
     "player_id": "00-0035687",
@@ -5102,11 +5167,11 @@
     "team": "BUF",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 11.7,
-    "receptions": 1.6,
-    "targets": 2.3,
+    "receiving_yards": 10.6,
+    "receptions": 1.5,
+    "targets": 2.2,
     "carries": 0.1,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0035692",
@@ -5145,7 +5210,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0035700",
@@ -5197,7 +5262,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0035707",
@@ -5262,7 +5327,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 11
+    "games_played": 12
   },
   {
     "player_id": "00-0035719",
@@ -5288,7 +5353,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0035795",
@@ -5301,7 +5366,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0035821",
@@ -5418,7 +5483,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 2
+    "games_played": 3
   },
   {
     "player_id": "00-0035900",
@@ -5444,7 +5509,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0035942",
@@ -5478,12 +5543,12 @@
     "position": "RB",
     "team": "CHI",
     "passing_yards": 0.0,
-    "rushing_yards": 29.0,
-    "receiving_yards": 0.0,
-    "receptions": 0.0,
-    "targets": 0.0,
-    "carries": 5.5,
-    "games_played": 2
+    "rushing_yards": 36.0,
+    "receiving_yards": 5.7,
+    "receptions": 0.7,
+    "targets": 0.7,
+    "carries": 4.7,
+    "games_played": 3
   },
   {
     "player_id": "00-0036036",
@@ -5496,7 +5561,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0036037",
@@ -5509,7 +5574,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0036040",
@@ -5535,7 +5600,20 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
+  },
+  {
+    "player_id": "00-0036093",
+    "player_display_name": "Bill Murray",
+    "position": "G",
+    "team": "LA",
+    "passing_yards": 0.0,
+    "rushing_yards": 0.0,
+    "receiving_yards": 0.0,
+    "receptions": 0.0,
+    "targets": 0.0,
+    "carries": 0.0,
+    "games_played": 1
   },
   {
     "player_id": "00-0036124",
@@ -5582,12 +5660,12 @@
     "position": "RB",
     "team": "PIT",
     "passing_yards": 0.0,
-    "rushing_yards": 30.7,
-    "receiving_yards": 15.6,
-    "receptions": 2.7,
-    "targets": 3.4,
-    "carries": 8.0,
-    "games_played": 7
+    "rushing_yards": 35.8,
+    "receiving_yards": 14.0,
+    "receptions": 2.5,
+    "targets": 3.1,
+    "carries": 8.4,
+    "games_played": 8
   },
   {
     "player_id": "00-0036157",
@@ -5626,7 +5704,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036162",
@@ -5639,7 +5717,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036171",
@@ -5676,9 +5754,9 @@
     "rushing_yards": 0.0,
     "receiving_yards": 0.0,
     "receptions": 0.0,
-    "targets": 0.7,
+    "targets": 0.8,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0036187",
@@ -5717,7 +5795,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0036199",
@@ -5743,7 +5821,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036212",
@@ -5782,7 +5860,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0036222",
@@ -5803,12 +5881,12 @@
     "position": "RB",
     "team": "IND",
     "passing_yards": 0.0,
-    "rushing_yards": 69.1,
-    "receiving_yards": 22.4,
+    "rushing_yards": 74.4,
+    "receiving_yards": 24.3,
     "receptions": 2.9,
     "targets": 4.1,
-    "carries": 17.1,
-    "games_played": 11
+    "carries": 17.4,
+    "games_played": 12
   },
   {
     "player_id": "00-0036224",
@@ -5821,7 +5899,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0036231",
@@ -5869,11 +5947,11 @@
     "team": "LA",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 15.9,
-    "receptions": 2.5,
-    "targets": 3.1,
+    "receiving_yards": 14.0,
+    "receptions": 2.4,
+    "targets": 3.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0036246",
@@ -5899,7 +5977,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0036252",
@@ -5908,11 +5986,11 @@
     "team": "PIT",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 29.7,
-    "receptions": 2.3,
-    "targets": 4.0,
+    "receiving_yards": 24.0,
+    "receptions": 2.0,
+    "targets": 3.5,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0036253",
@@ -5925,7 +6003,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036256",
@@ -5960,11 +6038,11 @@
     "team": "MIN",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 10.6,
-    "receptions": 1.3,
-    "targets": 2.3,
+    "receiving_yards": 10.5,
+    "receptions": 1.2,
+    "targets": 2.1,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0036260",
@@ -5997,13 +6075,13 @@
     "player_display_name": "Jordan Love",
     "position": "QB",
     "team": "GB",
-    "passing_yards": 283.8,
-    "rushing_yards": 2.3,
+    "passing_yards": 276.0,
+    "rushing_yards": 2.7,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 1.3,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036265",
@@ -6038,11 +6116,11 @@
     "team": "IND",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 26.0,
-    "receptions": 1.0,
-    "targets": 3.0,
+    "receiving_yards": 13.0,
+    "receptions": 0.5,
+    "targets": 2.0,
     "carries": 0.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0036272",
@@ -6063,12 +6141,12 @@
     "position": "RB",
     "team": "CHI",
     "passing_yards": 0.0,
-    "rushing_yards": 62.7,
-    "receiving_yards": 17.0,
-    "receptions": 2.6,
-    "targets": 3.1,
-    "carries": 16.8,
-    "games_played": 10
+    "rushing_yards": 62.9,
+    "receiving_yards": 24.3,
+    "receptions": 3.0,
+    "targets": 3.5,
+    "carries": 16.1,
+    "games_played": 11
   },
   {
     "player_id": "00-0036280",
@@ -6081,7 +6159,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0036281",
@@ -6094,7 +6172,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0036282",
@@ -6120,7 +6198,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 6
+    "games_played": 7
   },
   {
     "player_id": "00-0036286",
@@ -6172,7 +6250,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0036293",
@@ -6258,12 +6336,12 @@
     "position": "WR",
     "team": "NYG",
     "passing_yards": 0.0,
-    "rushing_yards": 2.8,
-    "receiving_yards": 17.5,
+    "rushing_yards": 2.9,
+    "receiving_yards": 15.7,
     "receptions": 1.4,
-    "targets": 3.6,
-    "carries": 0.4,
-    "games_played": 10
+    "targets": 3.4,
+    "carries": 0.5,
+    "games_played": 11
   },
   {
     "player_id": "00-0036313",
@@ -6276,7 +6354,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036321",
@@ -6289,7 +6367,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036322",
@@ -6297,12 +6375,12 @@
     "position": "WR",
     "team": "MIN",
     "passing_yards": 0.0,
-    "rushing_yards": -1.1,
-    "receiving_yards": 61.4,
-    "receptions": 5.2,
-    "targets": 8.1,
+    "rushing_yards": -1.0,
+    "receiving_yards": 62.7,
+    "receptions": 5.5,
+    "targets": 8.6,
     "carries": 0.2,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0036323",
@@ -6315,7 +6393,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036325",
@@ -6406,7 +6484,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0036338",
@@ -6471,7 +6549,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036349",
@@ -6484,7 +6562,20 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
+  },
+  {
+    "player_id": "00-0036354",
+    "player_display_name": "Kyle Hinton",
+    "position": "G",
+    "team": "ATL",
+    "passing_yards": 0.0,
+    "rushing_yards": 0.0,
+    "receiving_yards": 0.0,
+    "receptions": 0.0,
+    "targets": 0.0,
+    "carries": 0.0,
+    "games_played": 1
   },
   {
     "player_id": "00-0036355",
@@ -6519,11 +6610,11 @@
     "team": "DAL",
     "passing_yards": 0.0,
     "rushing_yards": -0.5,
-    "receiving_yards": 100.7,
-    "receptions": 8.0,
-    "targets": 12.1,
+    "receiving_yards": 103.5,
+    "receptions": 7.9,
+    "targets": 11.9,
     "carries": 0.2,
-    "games_played": 11
+    "games_played": 12
   },
   {
     "player_id": "00-0036361",
@@ -6549,7 +6640,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0036363",
@@ -6640,7 +6731,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036386",
@@ -6679,7 +6770,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036389",
@@ -6718,7 +6809,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0036406",
@@ -6770,7 +6861,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036410",
@@ -6822,7 +6913,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0036418",
@@ -6857,11 +6948,11 @@
     "team": "DEN",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 9.3,
-    "receptions": 1.2,
-    "targets": 1.8,
+    "receiving_yards": 10.4,
+    "receptions": 1.3,
+    "targets": 1.9,
     "carries": 0.0,
-    "games_played": 6
+    "games_played": 7
   },
   {
     "player_id": "00-0036425",
@@ -6869,12 +6960,12 @@
     "position": "RB",
     "team": "MIN",
     "passing_yards": 0.0,
-    "rushing_yards": 1.4,
-    "receiving_yards": 4.6,
-    "receptions": 0.6,
-    "targets": 0.6,
+    "rushing_yards": 1.3,
+    "receiving_yards": 4.2,
+    "receptions": 0.5,
+    "targets": 0.5,
     "carries": 0.4,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036428",
@@ -6887,7 +6978,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036429",
@@ -6895,12 +6986,12 @@
     "position": "TE",
     "team": "ATL",
     "passing_yards": 0.0,
-    "rushing_yards": 0.4,
-    "receiving_yards": 3.3,
-    "receptions": 0.4,
-    "targets": 1.1,
-    "carries": 0.3,
-    "games_played": 7
+    "rushing_yards": 1.8,
+    "receiving_yards": 4.1,
+    "receptions": 0.6,
+    "targets": 1.2,
+    "carries": 0.4,
+    "games_played": 8
   },
   {
     "player_id": "00-0036441",
@@ -6920,13 +7011,13 @@
     "player_display_name": "Joe Burrow",
     "position": "QB",
     "team": "CIN",
-    "passing_yards": 309.5,
-    "rushing_yards": 8.4,
+    "passing_yards": 294.2,
+    "rushing_yards": 10.8,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
-    "carries": 2.6,
-    "games_played": 10
+    "carries": 3.1,
+    "games_played": 11
   },
   {
     "player_id": "00-0036443",
@@ -7004,7 +7095,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 11
+    "games_played": 12
   },
   {
     "player_id": "00-0036501",
@@ -7017,7 +7108,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0036502",
@@ -7043,7 +7134,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0036510",
@@ -7065,11 +7156,11 @@
     "team": "BAL",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 36.6,
-    "receptions": 2.3,
-    "targets": 3.8,
+    "receiving_yards": 33.6,
+    "receptions": 2.1,
+    "targets": 3.6,
     "carries": 0.0,
-    "games_played": 11
+    "games_played": 12
   },
   {
     "player_id": "00-0036554",
@@ -7077,12 +7168,12 @@
     "position": "WR",
     "team": "HOU",
     "passing_yards": 0.0,
-    "rushing_yards": 1.5,
-    "receiving_yards": 67.0,
-    "receptions": 5.0,
-    "targets": 7.5,
+    "rushing_yards": 1.3,
+    "receiving_yards": 70.9,
+    "receptions": 5.1,
+    "targets": 7.6,
     "carries": 0.2,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0036555",
@@ -7147,7 +7238,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 6
+    "games_played": 7
   },
   {
     "player_id": "00-0036567",
@@ -7186,7 +7277,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0036589",
@@ -7208,11 +7299,11 @@
     "team": "JAX",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 1.0,
+    "receiving_yards": 0.9,
     "receptions": 0.1,
-    "targets": 0.3,
+    "targets": 0.2,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0036603",
@@ -7246,12 +7337,12 @@
     "position": "WR",
     "team": "DEN",
     "passing_yards": 0.0,
-    "rushing_yards": 2.3,
-    "receiving_yards": 39.8,
-    "receptions": 3.3,
-    "targets": 5.8,
+    "rushing_yards": 2.1,
+    "receiving_yards": 41.0,
+    "receptions": 3.5,
+    "targets": 6.0,
     "carries": 0.2,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036616",
@@ -7277,7 +7368,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0036618",
@@ -7303,7 +7394,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036622",
@@ -7342,7 +7433,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036625",
@@ -7355,7 +7446,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0036626",
@@ -7394,7 +7485,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036630",
@@ -7416,11 +7507,11 @@
     "team": "KC",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 21.1,
-    "receptions": 1.9,
+    "receiving_yards": 21.3,
+    "receptions": 2.0,
     "targets": 2.5,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036642",
@@ -7446,7 +7537,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 2
+    "games_played": 3
   },
   {
     "player_id": "00-0036643",
@@ -7485,7 +7576,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0036653",
@@ -7524,7 +7615,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036660",
@@ -7550,7 +7641,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0036677",
@@ -7563,7 +7654,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 6
+    "games_played": 7
   },
   {
     "player_id": "00-0036682",
@@ -7576,7 +7667,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0036683",
@@ -7589,7 +7680,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036695",
@@ -7602,7 +7693,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 2
+    "games_played": 3
   },
   {
     "player_id": "00-0036695",
@@ -7616,6 +7707,19 @@
     "targets": 0.0,
     "carries": 0.0,
     "games_played": 3
+  },
+  {
+    "player_id": "00-0036704",
+    "player_display_name": "Caleb Johnson",
+    "position": "LB",
+    "team": "HOU",
+    "passing_yards": 0.0,
+    "rushing_yards": 0.0,
+    "receiving_yards": 0.0,
+    "receptions": 0.0,
+    "targets": 0.0,
+    "carries": 0.0,
+    "games_played": 1
   },
   {
     "player_id": "00-0036705",
@@ -7641,7 +7745,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0036716",
@@ -7662,12 +7766,12 @@
     "position": "FB",
     "team": "DEN",
     "passing_yards": 0.0,
-    "rushing_yards": 0.7,
-    "receiving_yards": 1.3,
+    "rushing_yards": 1.0,
+    "receiving_yards": 1.2,
     "receptions": 0.2,
     "targets": 0.2,
-    "carries": 0.2,
-    "games_played": 9
+    "carries": 0.3,
+    "games_played": 10
   },
   {
     "player_id": "00-0036728",
@@ -7702,11 +7806,11 @@
     "team": "DET",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 12.0,
-    "receptions": 1.3,
+    "receiving_yards": 10.5,
+    "receptions": 1.1,
     "targets": 1.4,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0036775",
@@ -7732,7 +7836,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0036813",
@@ -7758,7 +7862,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 2
+    "games_played": 3
   },
   {
     "player_id": "00-0036816",
@@ -7798,6 +7902,19 @@
     "targets": 0.0,
     "carries": 0.0,
     "games_played": 5
+  },
+  {
+    "player_id": "00-0036841",
+    "player_display_name": "Austin Trammell",
+    "position": "WR",
+    "team": "JAX",
+    "passing_yards": 0.0,
+    "rushing_yards": 0.0,
+    "receiving_yards": 0.0,
+    "receptions": 0.0,
+    "targets": 0.0,
+    "carries": 0.0,
+    "games_played": 1
   },
   {
     "player_id": "00-0036842",
@@ -7849,7 +7966,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036862",
@@ -7888,7 +8005,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 6
+    "games_played": 7
   },
   {
     "player_id": "00-0036869",
@@ -7927,7 +8044,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0036875",
@@ -7979,7 +8096,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036884",
@@ -8018,7 +8135,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036893",
@@ -8039,12 +8156,12 @@
     "position": "TE",
     "team": "PIT",
     "passing_yards": 0.0,
-    "rushing_yards": 0.6,
-    "receiving_yards": 30.9,
-    "receptions": 3.2,
-    "targets": 4.3,
+    "rushing_yards": 0.5,
+    "receiving_yards": 28.2,
+    "receptions": 3.0,
+    "targets": 4.0,
     "carries": 0.5,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036898",
@@ -8066,11 +8183,11 @@
     "team": "CIN",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 90.9,
-    "receptions": 6.9,
-    "targets": 9.6,
+    "receiving_yards": 84.0,
+    "receptions": 6.4,
+    "targets": 9.2,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036901",
@@ -8096,7 +8213,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0036903",
@@ -8133,9 +8250,9 @@
     "rushing_yards": 0.0,
     "receiving_yards": 0.0,
     "receptions": 0.0,
-    "targets": 0.0,
+    "targets": 0.5,
     "carries": 0.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0036906",
@@ -8161,7 +8278,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.2,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036912",
@@ -8170,11 +8287,11 @@
     "team": "PHI",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 70.2,
-    "receptions": 6.2,
-    "targets": 10.6,
+    "receiving_yards": 91.8,
+    "receptions": 7.0,
+    "targets": 11.2,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0036914",
@@ -8187,7 +8304,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036916",
@@ -8218,7 +8335,7 @@
   {
     "player_id": "00-0036922",
     "player_display_name": "Patrick Johnson",
-    "position": "DE",
+    "position": "LB",
     "team": "LV",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
@@ -8252,7 +8369,20 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
+  },
+  {
+    "player_id": "00-0036932",
+    "player_display_name": "Micah Parsons",
+    "position": "LB",
+    "team": "GB",
+    "passing_yards": 0.0,
+    "rushing_yards": 0.0,
+    "receiving_yards": 0.0,
+    "receptions": 0.0,
+    "targets": 0.0,
+    "carries": 0.0,
+    "games_played": 1
   },
   {
     "player_id": "00-0036933",
@@ -8291,7 +8421,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0036940",
@@ -8305,6 +8435,19 @@
     "targets": 0.0,
     "carries": 0.0,
     "games_played": 9
+  },
+  {
+    "player_id": "00-0036941",
+    "player_display_name": "Andre Cisco",
+    "position": "SAF",
+    "team": "DET",
+    "passing_yards": 0.0,
+    "rushing_yards": 0.0,
+    "receiving_yards": 0.0,
+    "receptions": 0.0,
+    "targets": 0.0,
+    "carries": 0.0,
+    "games_played": 1
   },
   {
     "player_id": "00-0036941",
@@ -8382,7 +8525,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0036954",
@@ -8429,12 +8572,12 @@
     "position": "WR",
     "team": "DET",
     "passing_yards": 0.0,
-    "rushing_yards": 0.9,
-    "receiving_yards": 79.2,
+    "rushing_yards": 0.8,
+    "receiving_yards": 85.3,
     "receptions": 7.0,
     "targets": 9.7,
     "carries": 0.2,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036964",
@@ -8447,7 +8590,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036970",
@@ -8456,11 +8599,11 @@
     "team": "ATL",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 27.0,
+    "receiving_yards": 26.3,
     "receptions": 2.9,
-    "targets": 4.2,
+    "targets": 4.3,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036971",
@@ -8468,12 +8611,12 @@
     "position": "QB",
     "team": "JAX",
     "passing_yards": 258.5,
-    "rushing_yards": 11.3,
+    "rushing_yards": 10.4,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
-    "carries": 2.8,
-    "games_played": 10
+    "carries": 2.7,
+    "games_played": 11
   },
   {
     "player_id": "00-0036972",
@@ -8494,12 +8637,12 @@
     "position": "RB",
     "team": "NO",
     "passing_yards": 0.0,
-    "rushing_yards": 43.6,
-    "receiving_yards": 14.2,
-    "receptions": 2.8,
-    "targets": 3.8,
-    "carries": 10.4,
-    "games_played": 5
+    "rushing_yards": 44.2,
+    "receiving_yards": 15.5,
+    "receptions": 3.2,
+    "targets": 4.0,
+    "carries": 11.2,
+    "games_played": 6
   },
   {
     "player_id": "00-0036974",
@@ -8560,11 +8703,11 @@
     "team": "PHI",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 5.7,
-    "receptions": 1.3,
-    "targets": 2.0,
+    "receiving_yards": 18.5,
+    "receptions": 1.8,
+    "targets": 2.8,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0036981",
@@ -8629,7 +8772,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0036988",
@@ -8668,7 +8811,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 6
+    "games_played": 7
   },
   {
     "player_id": "00-0036992",
@@ -8741,12 +8884,12 @@
     "position": "RB",
     "team": "DAL",
     "passing_yards": 0.0,
-    "rushing_yards": 69.0,
-    "receiving_yards": 14.1,
-    "receptions": 2.5,
+    "rushing_yards": 71.7,
+    "receiving_yards": 14.8,
+    "receptions": 2.6,
     "targets": 3.0,
-    "carries": 17.1,
-    "games_played": 11
+    "carries": 18.1,
+    "games_played": 12
   },
   {
     "player_id": "00-0036998",
@@ -8759,7 +8902,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0037001",
@@ -8772,7 +8915,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0037002",
@@ -8863,7 +9006,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0037051",
@@ -8889,7 +9032,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0037073",
@@ -8928,7 +9071,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0037076",
@@ -8954,7 +9097,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0037081",
@@ -8980,7 +9123,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0037083",
@@ -8993,7 +9136,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0037085",
@@ -9001,12 +9144,12 @@
     "position": "RB",
     "team": "DEN",
     "passing_yards": 0.0,
-    "rushing_yards": 4.4,
-    "receiving_yards": 13.4,
-    "receptions": 1.2,
-    "targets": 1.4,
+    "rushing_yards": 5.5,
+    "receiving_yards": 11.2,
+    "receptions": 1.0,
+    "targets": 1.2,
     "carries": 1.2,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0037086",
@@ -9027,12 +9170,12 @@
     "position": "WR",
     "team": "GB",
     "passing_yards": 0.0,
-    "rushing_yards": 0.0,
-    "receiving_yards": 3.4,
-    "receptions": 0.5,
-    "targets": 1.0,
-    "carries": 0.0,
-    "games_played": 10
+    "rushing_yards": 0.3,
+    "receiving_yards": 4.9,
+    "receptions": 0.6,
+    "targets": 1.2,
+    "carries": 0.1,
+    "games_played": 11
   },
   {
     "player_id": "00-0037092",
@@ -9110,7 +9253,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0037120",
@@ -9149,7 +9292,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0037132",
@@ -9162,7 +9305,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0037137",
@@ -9188,7 +9331,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0037156",
@@ -9240,7 +9383,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0037191",
@@ -9253,7 +9396,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0037192",
@@ -9266,7 +9409,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0037193",
@@ -9279,7 +9422,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0037195",
@@ -9331,7 +9474,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0037224",
@@ -9352,12 +9495,12 @@
     "position": "RB",
     "team": "PIT",
     "passing_yards": 0.0,
-    "rushing_yards": 74.7,
-    "receiving_yards": 32.1,
-    "receptions": 3.2,
-    "targets": 4.5,
-    "carries": 13.5,
-    "games_played": 10
+    "rushing_yards": 72.1,
+    "receiving_yards": 29.2,
+    "receptions": 3.0,
+    "targets": 4.3,
+    "carries": 14.1,
+    "games_played": 11
   },
   {
     "player_id": "00-0037231",
@@ -9383,7 +9526,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0037236",
@@ -9409,7 +9552,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0037238",
@@ -9418,11 +9561,11 @@
     "team": "ATL",
     "passing_yards": 0.0,
     "rushing_yards": 0.4,
-    "receiving_yards": 80.1,
-    "receptions": 5.0,
-    "targets": 7.9,
+    "receiving_yards": 82.6,
+    "receptions": 5.1,
+    "targets": 8.1,
     "carries": 0.2,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0037239",
@@ -9431,11 +9574,11 @@
     "team": "NO",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 86.6,
+    "receiving_yards": 90.5,
     "receptions": 6.8,
-    "targets": 10.2,
+    "targets": 10.3,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0037240",
@@ -9443,12 +9586,12 @@
     "position": "WR",
     "team": "DET",
     "passing_yards": 0.0,
-    "rushing_yards": 0.9,
-    "receiving_yards": 61.1,
-    "receptions": 3.6,
-    "targets": 5.7,
-    "carries": 0.1,
-    "games_played": 10
+    "rushing_yards": 1.9,
+    "receiving_yards": 61.7,
+    "receptions": 3.8,
+    "targets": 6.0,
+    "carries": 0.2,
+    "games_played": 11
   },
   {
     "player_id": "00-0037241",
@@ -9500,7 +9643,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0037247",
@@ -9508,12 +9651,12 @@
     "position": "WR",
     "team": "DAL",
     "passing_yards": 0.0,
-    "rushing_yards": 0.6,
-    "receiving_yards": 78.0,
-    "receptions": 5.7,
+    "rushing_yards": 0.5,
+    "receiving_yards": 77.0,
+    "receptions": 5.6,
     "targets": 9.0,
     "carries": 0.1,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0037248",
@@ -9521,12 +9664,12 @@
     "position": "RB",
     "team": "BUF",
     "passing_yards": 0.0,
-    "rushing_yards": 106.0,
-    "receiving_yards": 11.3,
+    "rushing_yards": 107.0,
+    "receiving_yards": 11.0,
     "receptions": 1.4,
-    "targets": 2.1,
-    "carries": 20.9,
-    "games_played": 10
+    "targets": 2.0,
+    "carries": 21.9,
+    "games_played": 11
   },
   {
     "player_id": "00-0037249",
@@ -9539,7 +9682,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0037250",
@@ -9552,7 +9695,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0037252",
@@ -9561,11 +9704,11 @@
     "team": "MIA",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 31.3,
-    "receptions": 2.9,
-    "targets": 4.6,
+    "receiving_yards": 33.0,
+    "receptions": 3.3,
+    "targets": 4.9,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0037253",
@@ -9591,7 +9734,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0037255",
@@ -9643,7 +9786,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0037261",
@@ -9651,12 +9794,12 @@
     "position": "WR",
     "team": "BUF",
     "passing_yards": 0.0,
-    "rushing_yards": 3.1,
-    "receiving_yards": 53.9,
-    "receptions": 3.8,
-    "targets": 5.4,
+    "rushing_yards": 2.8,
+    "receiving_yards": 52.0,
+    "receptions": 3.7,
+    "targets": 5.5,
     "carries": 0.5,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0037262",
@@ -9708,7 +9851,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 11
+    "games_played": 12
   },
   {
     "player_id": "00-0037271",
@@ -9721,7 +9864,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0037275",
@@ -9794,12 +9937,12 @@
     "position": "P",
     "team": "KC",
     "passing_yards": 0.0,
-    "rushing_yards": 1.2,
+    "rushing_yards": 1.1,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.1,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0037287",
@@ -9838,7 +9981,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0037291",
@@ -9860,11 +10003,11 @@
     "team": "IND",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 2.6,
-    "receptions": 0.5,
+    "receiving_yards": 2.3,
+    "receptions": 0.4,
     "targets": 0.9,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0037294",
@@ -9877,7 +10020,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0037301",
@@ -9968,7 +10111,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0037317",
@@ -10085,7 +10228,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0037404",
@@ -10098,7 +10241,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0037410",
@@ -10106,12 +10249,12 @@
     "position": "RB",
     "team": "DAL",
     "passing_yards": 0.0,
-    "rushing_yards": 32.0,
-    "receiving_yards": 5.0,
-    "receptions": 1.0,
-    "targets": 1.0,
+    "rushing_yards": 26.5,
+    "receiving_yards": 2.5,
+    "receptions": 0.5,
+    "targets": 0.5,
     "carries": 5.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0037412",
@@ -10163,7 +10306,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0037468",
@@ -10228,7 +10371,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0037512",
@@ -10250,11 +10393,11 @@
     "team": "DET",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 1.6,
+    "receiving_yards": 1.4,
     "receptions": 0.1,
     "targets": 0.1,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0037525",
@@ -10262,12 +10405,12 @@
     "position": "RB",
     "team": "MIN",
     "passing_yards": 0.0,
-    "rushing_yards": 46.5,
-    "receiving_yards": 1.0,
-    "receptions": 0.5,
-    "targets": 1.2,
-    "carries": 11.8,
-    "games_played": 6
+    "rushing_yards": 48.1,
+    "receiving_yards": 1.9,
+    "receptions": 0.6,
+    "targets": 1.1,
+    "carries": 11.9,
+    "games_played": 7
   },
   {
     "player_id": "00-0037526",
@@ -10319,7 +10462,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0037549",
@@ -10332,7 +10475,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0037557",
@@ -10340,12 +10483,12 @@
     "position": "RB",
     "team": "LA",
     "passing_yards": 0.0,
-    "rushing_yards": 33.3,
-    "receiving_yards": 1.7,
-    "receptions": 0.3,
-    "targets": 0.3,
-    "carries": 6.7,
-    "games_played": 3
+    "rushing_yards": 25.0,
+    "receiving_yards": 1.2,
+    "receptions": 0.2,
+    "targets": 0.2,
+    "carries": 5.0,
+    "games_played": 4
   },
   {
     "player_id": "00-0037561",
@@ -10358,7 +10501,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0037578",
@@ -10371,7 +10514,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0037585",
@@ -10384,7 +10527,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0037587",
@@ -10397,7 +10540,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0037594",
@@ -10410,7 +10553,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0037596",
@@ -10436,7 +10579,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0037614",
@@ -10488,7 +10631,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0037661",
@@ -10514,7 +10657,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0037664",
@@ -10549,11 +10692,11 @@
     "team": "MIA",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 19.2,
-    "receptions": 1.0,
-    "targets": 1.4,
+    "receiving_yards": 16.0,
+    "receptions": 0.8,
+    "targets": 1.3,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0037667",
@@ -10566,7 +10709,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0037686",
@@ -10592,7 +10735,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 11
+    "games_played": 12
   },
   {
     "player_id": "00-0037711",
@@ -10614,11 +10757,11 @@
     "team": "NYJ",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 67.2,
-    "receptions": 5.3,
-    "targets": 8.2,
+    "receiving_yards": 69.6,
+    "receptions": 5.2,
+    "targets": 7.9,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0037741",
@@ -10657,7 +10800,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0037744",
@@ -10722,7 +10865,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0037755",
@@ -10748,7 +10891,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0037757",
@@ -10787,7 +10930,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0037801",
@@ -10795,12 +10938,12 @@
     "position": "WR",
     "team": "DAL",
     "passing_yards": 0.0,
-    "rushing_yards": 7.5,
-    "receiving_yards": 6.1,
-    "receptions": 0.6,
-    "targets": 1.4,
-    "carries": 0.6,
-    "games_played": 8
+    "rushing_yards": 7.8,
+    "receiving_yards": 8.9,
+    "receptions": 0.7,
+    "targets": 1.6,
+    "carries": 0.7,
+    "games_played": 9
   },
   {
     "player_id": "00-0037805",
@@ -10878,7 +11021,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0037816",
@@ -11030,11 +11173,11 @@
     "team": "NYG",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 61.0,
-    "receptions": 5.6,
-    "targets": 8.3,
+    "receiving_yards": 58.2,
+    "receptions": 5.2,
+    "targets": 7.7,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0037839",
@@ -11047,7 +11190,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0037840",
@@ -11055,12 +11198,12 @@
     "position": "RB",
     "team": "LA",
     "passing_yards": 0.0,
-    "rushing_yards": 61.6,
-    "receiving_yards": 26.7,
+    "rushing_yards": 60.2,
+    "receiving_yards": 26.0,
     "receptions": 3.8,
     "targets": 5.1,
-    "carries": 13.9,
-    "games_played": 10
+    "carries": 13.7,
+    "games_played": 11
   },
   {
     "player_id": "00-0037841",
@@ -11073,7 +11216,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0037842",
@@ -11099,7 +11242,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0037844",
@@ -11138,7 +11281,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 11
+    "games_played": 12
   },
   {
     "player_id": "00-0038039",
@@ -11190,7 +11333,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0038046",
@@ -11212,11 +11355,11 @@
     "team": "GB",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 5.8,
-    "receptions": 1.2,
-    "targets": 2.3,
+    "receiving_yards": 5.0,
+    "receptions": 1.0,
+    "targets": 2.0,
     "carries": 0.0,
-    "games_played": 6
+    "games_played": 7
   },
   {
     "player_id": "00-0038094",
@@ -11229,7 +11372,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0038098",
@@ -11368,11 +11511,11 @@
     "team": "TEN",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 8.1,
+    "receiving_yards": 7.3,
     "receptions": 1.2,
     "targets": 1.9,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0038116",
@@ -11432,12 +11575,12 @@
     "position": "RB",
     "team": "NYJ",
     "passing_yards": 0.0,
-    "rushing_yards": 58.5,
-    "receiving_yards": 34.8,
-    "receptions": 3.3,
-    "targets": 3.5,
-    "carries": 16.2,
-    "games_played": 6
+    "rushing_yards": 53.4,
+    "receiving_yards": 29.9,
+    "receptions": 2.9,
+    "targets": 3.3,
+    "carries": 15.4,
+    "games_played": 7
   },
   {
     "player_id": "00-0038121",
@@ -11450,7 +11593,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0038123",
@@ -11463,7 +11606,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 11
+    "games_played": 12
   },
   {
     "player_id": "00-0038124",
@@ -11472,11 +11615,11 @@
     "team": "GB",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 91.6,
-    "receptions": 5.2,
-    "targets": 7.9,
+    "receiving_yards": 89.2,
+    "receptions": 5.1,
+    "targets": 7.5,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0038125",
@@ -11489,7 +11632,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0038127",
@@ -11502,7 +11645,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0038128",
@@ -11554,7 +11697,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0038134",
@@ -11580,7 +11723,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0038359",
@@ -11588,12 +11731,12 @@
     "position": "WR",
     "team": "LA",
     "passing_yards": 0.0,
-    "rushing_yards": 0.0,
-    "receiving_yards": 10.0,
-    "receptions": 0.5,
+    "rushing_yards": 2.2,
+    "receiving_yards": 8.8,
+    "receptions": 0.6,
     "targets": 0.8,
-    "carries": 0.0,
-    "games_played": 4
+    "carries": 0.4,
+    "games_played": 5
   },
   {
     "player_id": "00-0038360",
@@ -11632,7 +11775,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0038387",
@@ -11645,7 +11788,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0038389",
@@ -11671,7 +11814,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 6
+    "games_played": 7
   },
   {
     "player_id": "00-0038393",
@@ -11736,7 +11879,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0038399",
@@ -11783,12 +11926,12 @@
     "position": "RB",
     "team": "PIT",
     "passing_yards": 0.0,
-    "rushing_yards": 7.0,
-    "receiving_yards": 0.3,
+    "rushing_yards": 6.1,
+    "receiving_yards": 0.2,
     "receptions": 0.1,
     "targets": 0.1,
-    "carries": 1.1,
-    "games_played": 7
+    "carries": 1.0,
+    "games_played": 8
   },
   {
     "player_id": "00-0038412",
@@ -11801,7 +11944,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0038414",
@@ -11892,7 +12035,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0038476",
@@ -11952,12 +12095,12 @@
     "position": "WR",
     "team": "NYG",
     "passing_yards": 0.0,
-    "rushing_yards": 0.0,
-    "receiving_yards": 6.0,
-    "receptions": 1.0,
-    "targets": 1.0,
-    "carries": 0.0,
-    "games_played": 1
+    "rushing_yards": 24.5,
+    "receiving_yards": 3.0,
+    "receptions": 0.5,
+    "targets": 0.5,
+    "carries": 0.5,
+    "games_played": 2
   },
   {
     "player_id": "00-0038498",
@@ -11983,7 +12126,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 11
+    "games_played": 12
   },
   {
     "player_id": "00-0038505",
@@ -12009,7 +12152,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0038514",
@@ -12031,11 +12174,11 @@
     "team": "HOU",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 0.0,
-    "receptions": 0.0,
-    "targets": 0.0,
+    "receiving_yards": 0.7,
+    "receptions": 0.3,
+    "targets": 0.3,
     "carries": 0.0,
-    "games_played": 2
+    "games_played": 3
   },
   {
     "player_id": "00-0038519",
@@ -12074,7 +12217,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 2
+    "games_played": 3
   },
   {
     "player_id": "00-0038540",
@@ -12100,7 +12243,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0038542",
@@ -12108,12 +12251,12 @@
     "position": "RB",
     "team": "ATL",
     "passing_yards": 0.0,
-    "rushing_yards": 95.1,
-    "receiving_yards": 25.6,
-    "receptions": 3.5,
-    "targets": 4.5,
-    "carries": 18.5,
-    "games_played": 10
+    "rushing_yards": 100.2,
+    "receiving_yards": 26.2,
+    "receptions": 3.4,
+    "targets": 4.3,
+    "carries": 19.3,
+    "games_played": 11
   },
   {
     "player_id": "00-0038543",
@@ -12152,7 +12295,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0038547",
@@ -12191,7 +12334,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0038551",
@@ -12217,7 +12360,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0038553",
@@ -12269,7 +12412,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0038557",
@@ -12282,7 +12425,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0038558",
@@ -12321,7 +12464,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0038562",
@@ -12334,7 +12477,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0038562",
@@ -12412,7 +12555,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0038570",
@@ -12425,7 +12568,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0038571",
@@ -12490,7 +12633,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0038578",
@@ -12516,7 +12659,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0038581",
@@ -12529,7 +12672,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0038586",
@@ -12555,7 +12698,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0038588",
@@ -12568,7 +12711,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0038591",
@@ -12607,7 +12750,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0038597",
@@ -12615,12 +12758,12 @@
     "position": "RB",
     "team": "CIN",
     "passing_yards": 0.0,
-    "rushing_yards": 44.7,
-    "receiving_yards": 27.6,
-    "receptions": 5.2,
-    "targets": 6.2,
+    "rushing_yards": 43.1,
+    "receiving_yards": 25.4,
+    "receptions": 4.8,
+    "targets": 5.8,
     "carries": 11.9,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0038599",
@@ -12633,7 +12776,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 6
+    "games_played": 7
   },
   {
     "player_id": "00-0038601",
@@ -12672,7 +12815,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0038606",
@@ -12719,12 +12862,12 @@
     "position": "RB",
     "team": "JAX",
     "passing_yards": 0.0,
-    "rushing_yards": 26.1,
-    "receiving_yards": 4.9,
+    "rushing_yards": 27.2,
+    "receiving_yards": 4.5,
     "receptions": 0.5,
     "targets": 0.6,
-    "carries": 6.3,
-    "games_played": 10
+    "carries": 6.8,
+    "games_played": 11
   },
   {
     "player_id": "00-0038614",
@@ -12745,12 +12888,12 @@
     "position": "WR",
     "team": "HOU",
     "passing_yards": 0.0,
-    "rushing_yards": 1.6,
-    "receiving_yards": 35.8,
-    "receptions": 3.0,
-    "targets": 5.7,
+    "rushing_yards": 1.5,
+    "receiving_yards": 33.5,
+    "receptions": 2.8,
+    "targets": 5.5,
     "carries": 0.4,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0038619",
@@ -12759,11 +12902,11 @@
     "team": "CIN",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 9.5,
-    "receptions": 1.5,
-    "targets": 2.0,
+    "receiving_yards": 23.3,
+    "receptions": 1.7,
+    "targets": 2.3,
     "carries": 0.0,
-    "games_played": 2
+    "games_played": 3
   },
   {
     "player_id": "00-0038620",
@@ -12815,7 +12958,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0038625",
@@ -12828,7 +12971,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0038628",
@@ -12880,7 +13023,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0038643",
@@ -12945,7 +13088,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0038679",
@@ -12956,9 +13099,9 @@
     "rushing_yards": 0.0,
     "receiving_yards": 0.0,
     "receptions": 0.0,
-    "targets": 2.0,
+    "targets": 1.0,
     "carries": 0.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0038685",
@@ -12966,12 +13109,12 @@
     "position": "RB",
     "team": "GB",
     "passing_yards": 0.0,
-    "rushing_yards": 14.2,
-    "receiving_yards": 5.2,
-    "receptions": 0.8,
-    "targets": 1.2,
-    "carries": 3.4,
-    "games_played": 5
+    "rushing_yards": 12.5,
+    "receiving_yards": 8.0,
+    "receptions": 1.3,
+    "targets": 1.8,
+    "carries": 3.0,
+    "games_played": 6
   },
   {
     "player_id": "00-0038694",
@@ -13005,12 +13148,12 @@
     "position": "RB",
     "team": "HOU",
     "passing_yards": 0.0,
-    "rushing_yards": 21.7,
-    "receiving_yards": 1.0,
-    "receptions": 1.3,
-    "targets": 2.0,
-    "carries": 6.0,
-    "games_played": 3
+    "rushing_yards": 16.2,
+    "receiving_yards": 0.8,
+    "receptions": 1.0,
+    "targets": 1.5,
+    "carries": 4.5,
+    "games_played": 4
   },
   {
     "player_id": "00-0038710",
@@ -13096,12 +13239,12 @@
     "position": "RB",
     "team": "DAL",
     "passing_yards": 0.0,
-    "rushing_yards": 2.8,
-    "receiving_yards": 1.9,
+    "rushing_yards": 2.5,
+    "receiving_yards": 2.0,
     "receptions": 0.6,
     "targets": 0.6,
-    "carries": 0.6,
-    "games_played": 9
+    "carries": 0.5,
+    "games_played": 10
   },
   {
     "player_id": "00-0038740",
@@ -13166,7 +13309,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0038782",
@@ -13187,12 +13330,12 @@
     "position": "TE",
     "team": "DEN",
     "passing_yards": 0.0,
-    "rushing_yards": 0.9,
-    "receiving_yards": 6.7,
+    "rushing_yards": 0.8,
+    "receiving_yards": 6.6,
     "receptions": 1.0,
-    "targets": 1.3,
+    "targets": 1.4,
     "carries": 0.1,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0038788",
@@ -13257,7 +13400,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0038820",
@@ -13270,7 +13413,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0038823",
@@ -13283,7 +13426,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0038824",
@@ -13335,7 +13478,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0038848",
@@ -13395,12 +13538,12 @@
     "position": "RB",
     "team": "DET",
     "passing_yards": 0.0,
-    "rushing_yards": 1.0,
+    "rushing_yards": 0.9,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.2,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0038905",
@@ -13465,7 +13608,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0038933",
@@ -13474,11 +13617,11 @@
     "team": "BUF",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 54.1,
-    "receptions": 3.6,
-    "targets": 4.6,
+    "receiving_yards": 50.0,
+    "receptions": 3.4,
+    "targets": 4.3,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0038934",
@@ -13500,11 +13643,11 @@
     "team": "JAX",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 38.1,
-    "receptions": 3.5,
-    "targets": 4.3,
+    "receiving_yards": 39.9,
+    "receptions": 3.6,
+    "targets": 4.4,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0038936",
@@ -13517,7 +13660,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0038938",
@@ -13526,11 +13669,11 @@
     "team": "NYG",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 2.0,
-    "receptions": 0.5,
-    "targets": 1.5,
+    "receiving_yards": 1.3,
+    "receptions": 0.3,
+    "targets": 1.0,
     "carries": 0.0,
-    "games_played": 2
+    "games_played": 3
   },
   {
     "player_id": "00-0038940",
@@ -13543,7 +13686,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0038951",
@@ -13564,12 +13707,12 @@
     "position": "WR",
     "team": "DEN",
     "passing_yards": 0.0,
-    "rushing_yards": 5.1,
-    "receiving_yards": 16.0,
-    "receptions": 1.4,
-    "targets": 2.2,
+    "rushing_yards": 4.3,
+    "receiving_yards": 14.2,
+    "receptions": 1.2,
+    "targets": 2.0,
     "carries": 0.8,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0038977",
@@ -13577,12 +13720,12 @@
     "position": "WR",
     "team": "HOU",
     "passing_yards": 0.0,
-    "rushing_yards": 0.5,
-    "receiving_yards": 49.0,
-    "receptions": 2.8,
-    "targets": 4.5,
-    "carries": 0.5,
-    "games_played": 4
+    "rushing_yards": 0.4,
+    "receiving_yards": 52.0,
+    "receptions": 3.0,
+    "targets": 4.8,
+    "carries": 0.6,
+    "games_played": 5
   },
   {
     "player_id": "00-0038978",
@@ -13595,7 +13738,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0038980",
@@ -13608,7 +13751,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0038982",
@@ -13621,7 +13764,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0038984",
@@ -13647,7 +13790,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0038994",
@@ -13668,12 +13811,12 @@
     "position": "TE",
     "team": "GB",
     "passing_yards": 0.0,
-    "rushing_yards": 1.3,
-    "receiving_yards": 37.0,
-    "receptions": 3.7,
-    "targets": 5.6,
+    "rushing_yards": 1.2,
+    "receiving_yards": 35.8,
+    "receptions": 3.6,
+    "targets": 5.5,
     "carries": 0.4,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0038997",
@@ -13695,11 +13838,11 @@
     "team": "KC",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 56.0,
-    "receptions": 4.0,
-    "targets": 5.0,
+    "receiving_yards": 41.7,
+    "receptions": 3.0,
+    "targets": 4.7,
     "carries": 0.0,
-    "games_played": 2
+    "games_played": 3
   },
   {
     "player_id": "00-0039000",
@@ -13712,7 +13855,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0039001",
@@ -13738,7 +13881,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039006",
@@ -13751,7 +13894,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0039007",
@@ -13777,7 +13920,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0039014",
@@ -13855,7 +13998,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0039032",
@@ -13985,7 +14128,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039061",
@@ -14032,12 +14175,12 @@
     "position": "WR",
     "team": "BAL",
     "passing_yards": 0.0,
-    "rushing_yards": 3.8,
-    "receiving_yards": 78.5,
-    "receptions": 5.7,
-    "targets": 8.2,
-    "carries": 0.7,
-    "games_played": 10
+    "rushing_yards": 3.5,
+    "receiving_yards": 81.4,
+    "receptions": 5.6,
+    "targets": 8.1,
+    "carries": 0.8,
+    "games_played": 11
   },
   {
     "player_id": "00-0039065",
@@ -14046,11 +14189,11 @@
     "team": "DET",
     "passing_yards": 0.0,
     "rushing_yards": 0.2,
-    "receiving_yards": 47.7,
+    "receiving_yards": 47.4,
     "receptions": 3.9,
-    "targets": 5.9,
+    "targets": 5.8,
     "carries": 0.1,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039066",
@@ -14072,11 +14215,11 @@
     "team": "KC",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 61.0,
-    "receptions": 5.1,
-    "targets": 6.3,
+    "receiving_yards": 55.8,
+    "receptions": 4.8,
+    "targets": 6.1,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0039068",
@@ -14102,7 +14245,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039071",
@@ -14124,11 +14267,11 @@
     "team": "LA",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 12.2,
-    "receptions": 1.4,
+    "receiving_yards": 12.4,
+    "receptions": 1.5,
     "targets": 1.9,
     "carries": 0.1,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0039075",
@@ -14167,7 +14310,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0039107",
@@ -14206,7 +14349,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039111",
@@ -14232,7 +14375,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039137",
@@ -14245,7 +14388,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039138",
@@ -14258,7 +14401,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 6
+    "games_played": 7
   },
   {
     "player_id": "00-0039139",
@@ -14266,12 +14409,12 @@
     "position": "RB",
     "team": "DET",
     "passing_yards": 0.0,
-    "rushing_yards": 109.8,
-    "receiving_yards": 40.4,
+    "rushing_yards": 118.5,
+    "receiving_yards": 41.0,
     "receptions": 4.5,
-    "targets": 5.8,
-    "carries": 22.2,
-    "games_played": 10
+    "targets": 5.7,
+    "carries": 22.1,
+    "games_played": 11
   },
   {
     "player_id": "00-0039140",
@@ -14284,7 +14427,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0039141",
@@ -14297,7 +14440,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0039142",
@@ -14310,7 +14453,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0039145",
@@ -14401,7 +14544,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0039156",
@@ -14434,26 +14577,26 @@
     "player_display_name": "C.J. Stroud",
     "position": "QB",
     "team": "HOU",
-    "passing_yards": 265.6,
-    "rushing_yards": 14.7,
+    "passing_yards": 272.9,
+    "rushing_yards": 15.8,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
-    "carries": 2.9,
-    "games_played": 10
+    "carries": 3.1,
+    "games_played": 11
   },
   {
     "player_id": "00-0039164",
     "player_display_name": "Anthony Richardson",
     "position": "QB",
     "team": "IND",
-    "passing_yards": 4.0,
-    "rushing_yards": 3.0,
-    "receiving_yards": 0.0,
-    "receptions": 0.0,
-    "targets": 0.0,
-    "carries": 1.5,
-    "games_played": 2
+    "passing_yards": 68.7,
+    "rushing_yards": 19.7,
+    "receiving_yards": -2.7,
+    "receptions": 0.3,
+    "targets": 0.3,
+    "carries": 5.3,
+    "games_played": 3
   },
   {
     "player_id": "00-0039165",
@@ -14479,7 +14622,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0039169",
@@ -14505,7 +14648,20 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
+  },
+  {
+    "player_id": "00-0039174",
+    "player_display_name": "Chukwuebuka Godrick",
+    "position": "OT",
+    "team": "MIA",
+    "passing_yards": 0.0,
+    "rushing_yards": 0.0,
+    "receiving_yards": 0.0,
+    "receptions": 0.0,
+    "targets": 0.0,
+    "carries": 0.0,
+    "games_played": 1
   },
   {
     "player_id": "00-0039176",
@@ -14518,7 +14674,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0039178",
@@ -14531,7 +14687,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0039229",
@@ -14544,7 +14700,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0039232",
@@ -14557,7 +14713,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039233",
@@ -14570,7 +14726,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0039234",
@@ -14583,7 +14739,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0039239",
@@ -14664,6 +14820,19 @@
     "games_played": 6
   },
   {
+    "player_id": "00-0039291",
+    "player_display_name": "Eric Watts",
+    "position": "DE",
+    "team": "MIA",
+    "passing_yards": 0.0,
+    "rushing_yards": 0.0,
+    "receiving_yards": 0.0,
+    "receptions": 0.0,
+    "targets": 0.0,
+    "carries": 0.0,
+    "games_played": 1
+  },
+  {
     "player_id": "00-0039299",
     "player_display_name": "George Holani",
     "position": "RB",
@@ -14700,7 +14869,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0039323",
@@ -14713,7 +14882,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039324",
@@ -14726,7 +14895,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0039325",
@@ -14748,11 +14917,11 @@
     "team": "NYG",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 74.7,
-    "receptions": 6.5,
-    "targets": 9.7,
+    "receiving_yards": 74.9,
+    "receptions": 6.3,
+    "targets": 9.4,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039338",
@@ -14791,7 +14960,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039341",
@@ -14830,7 +14999,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039344",
@@ -14878,11 +15047,11 @@
     "team": "DAL",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": -1.5,
+    "receiving_yards": -1.2,
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0039349",
@@ -14934,7 +15103,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0039355",
@@ -14960,7 +15129,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0039358",
@@ -14981,12 +15150,12 @@
     "position": "TE",
     "team": "HOU",
     "passing_yards": 0.0,
-    "rushing_yards": 0.8,
-    "receiving_yards": 2.8,
-    "receptions": 0.5,
-    "targets": 0.5,
-    "carries": 0.5,
-    "games_played": 6
+    "rushing_yards": 0.7,
+    "receiving_yards": 2.4,
+    "receptions": 0.4,
+    "targets": 0.4,
+    "carries": 0.4,
+    "games_played": 7
   },
   {
     "player_id": "00-0039360",
@@ -15020,12 +15189,12 @@
     "position": "RB",
     "team": "DET",
     "passing_yards": 0.0,
-    "rushing_yards": 16.2,
-    "receiving_yards": 8.8,
-    "receptions": 0.9,
-    "targets": 1.0,
-    "carries": 3.7,
-    "games_played": 10
+    "rushing_yards": 16.5,
+    "receiving_yards": 7.6,
+    "receptions": 1.0,
+    "targets": 1.2,
+    "carries": 3.9,
+    "games_played": 11
   },
   {
     "player_id": "00-0039365",
@@ -15090,7 +15259,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0039372",
@@ -15124,12 +15293,12 @@
     "position": "RB",
     "team": "NO",
     "passing_yards": 0.0,
-    "rushing_yards": 39.0,
-    "receiving_yards": 5.0,
-    "receptions": 1.0,
-    "targets": 1.0,
-    "carries": 11.0,
-    "games_played": 2
+    "rushing_yards": 33.0,
+    "receiving_yards": 3.3,
+    "receptions": 0.7,
+    "targets": 0.7,
+    "carries": 9.3,
+    "games_played": 3
   },
   {
     "player_id": "00-0039374",
@@ -15155,7 +15324,20 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
+  },
+  {
+    "player_id": "00-0039376",
+    "player_display_name": "Spencer Rattler",
+    "position": "QB",
+    "team": "NO",
+    "passing_yards": 0.0,
+    "rushing_yards": 0.0,
+    "receiving_yards": 0.0,
+    "receptions": 0.0,
+    "targets": 0.0,
+    "carries": 0.0,
+    "games_played": 1
   },
   {
     "player_id": "00-0039377",
@@ -15249,6 +15431,19 @@
     "games_played": 2
   },
   {
+    "player_id": "00-0039390",
+    "player_display_name": "Marcellas Dial Jr.",
+    "position": "DB",
+    "team": "MIA",
+    "passing_yards": 0.0,
+    "rushing_yards": 0.0,
+    "receiving_yards": 0.0,
+    "receptions": 0.0,
+    "targets": 0.0,
+    "carries": 0.0,
+    "games_played": 1
+  },
+  {
     "player_id": "00-0039391",
     "player_display_name": "Kimani Vidal",
     "position": "RB",
@@ -15275,17 +15470,30 @@
     "games_played": 3
   },
   {
+    "player_id": "00-0039396",
+    "player_display_name": "Mekhi Wingo",
+    "position": "DT",
+    "team": "DET",
+    "passing_yards": 0.0,
+    "rushing_yards": 0.0,
+    "receiving_yards": 0.0,
+    "receptions": 0.0,
+    "targets": 0.0,
+    "carries": 0.0,
+    "games_played": 1
+  },
+  {
     "player_id": "00-0039398",
     "player_display_name": "Joe Milton III",
     "position": "QB",
     "team": "PHI",
-    "passing_yards": 155.0,
-    "rushing_yards": 35.5,
+    "passing_yards": 213.7,
+    "rushing_yards": 28.7,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
-    "carries": 7.0,
-    "games_played": 2
+    "carries": 5.7,
+    "games_played": 3
   },
   {
     "player_id": "00-0039401",
@@ -15298,7 +15506,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0039402",
@@ -15324,7 +15532,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039405",
@@ -15376,7 +15584,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0039409",
@@ -15389,7 +15597,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039410",
@@ -15441,7 +15649,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0039423",
@@ -15467,7 +15675,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 2
+    "games_played": 3
   },
   {
     "player_id": "00-0039424",
@@ -15476,11 +15684,11 @@
     "team": "NO",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 45.5,
-    "receptions": 4.4,
-    "targets": 6.1,
+    "receiving_yards": 43.8,
+    "receptions": 4.3,
+    "targets": 6.3,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039430",
@@ -15506,7 +15714,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0039433",
@@ -15566,12 +15774,25 @@
     "position": "WR",
     "team": "NYJ",
     "passing_yards": 0.0,
-    "rushing_yards": 2.5,
-    "receiving_yards": 19.3,
-    "receptions": 1.6,
+    "rushing_yards": 2.0,
+    "receiving_yards": 18.0,
+    "receptions": 1.5,
     "targets": 2.2,
-    "carries": 0.4,
-    "games_played": 10
+    "carries": 0.5,
+    "games_played": 11
+  },
+  {
+    "player_id": "00-0039457",
+    "player_display_name": "Jacoby Windmon",
+    "position": "LB",
+    "team": "PIT",
+    "passing_yards": 0.0,
+    "rushing_yards": 0.0,
+    "receiving_yards": 0.0,
+    "receptions": 0.0,
+    "targets": 0.0,
+    "carries": 0.0,
+    "games_played": 1
   },
   {
     "player_id": "00-0039459",
@@ -15675,7 +15896,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0039489",
@@ -15702,6 +15923,19 @@
     "targets": 6.7,
     "carries": 0.2,
     "games_played": 9
+  },
+  {
+    "player_id": "00-0039494",
+    "player_display_name": "Kenny Dyson Jr.",
+    "position": "LB",
+    "team": "MIN",
+    "passing_yards": 0.0,
+    "rushing_yards": 0.0,
+    "receiving_yards": 0.0,
+    "receptions": 0.0,
+    "targets": 0.0,
+    "carries": 0.0,
+    "games_played": 1
   },
   {
     "player_id": "00-0039498",
@@ -15749,11 +15983,11 @@
     "team": "DAL",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 14.6,
+    "receiving_yards": 14.7,
     "receptions": 1.6,
-    "targets": 2.4,
+    "targets": 2.2,
     "carries": 0.0,
-    "games_played": 11
+    "games_played": 12
   },
   {
     "player_id": "00-0039532",
@@ -15766,7 +16000,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0039576",
@@ -15779,7 +16013,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 11
+    "games_played": 12
   },
   {
     "player_id": "00-0039578",
@@ -15831,7 +16065,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0039632",
@@ -15844,7 +16078,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0039634",
@@ -15857,7 +16091,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039637",
@@ -15956,12 +16190,12 @@
     "position": "RB",
     "team": "DEN",
     "passing_yards": 0.0,
-    "rushing_yards": 1.0,
+    "rushing_yards": 7.5,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
-    "carries": 0.3,
-    "games_played": 3
+    "carries": 2.0,
+    "games_played": 4
   },
   {
     "player_id": "00-0039710",
@@ -16020,13 +16254,13 @@
     "player_display_name": "Bo Nix",
     "position": "QB",
     "team": "DEN",
-    "passing_yards": 195.5,
-    "rushing_yards": 12.1,
+    "passing_yards": 193.1,
+    "rushing_yards": 11.6,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
-    "carries": 4.3,
-    "games_played": 10
+    "carries": 4.0,
+    "games_played": 11
   },
   {
     "player_id": "00-0039733",
@@ -16039,7 +16273,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0039734",
@@ -16052,7 +16286,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039735",
@@ -16086,12 +16320,12 @@
     "position": "RB",
     "team": "LA",
     "passing_yards": 0.0,
-    "rushing_yards": 54.7,
-    "receiving_yards": 11.8,
-    "receptions": 1.3,
-    "targets": 2.1,
-    "carries": 10.3,
-    "games_played": 10
+    "rushing_yards": 66.5,
+    "receiving_yards": 12.6,
+    "receptions": 1.4,
+    "targets": 2.2,
+    "carries": 12.3,
+    "games_played": 11
   },
   {
     "player_id": "00-0039739",
@@ -16100,11 +16334,11 @@
     "team": "PIT",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 38.5,
-    "receptions": 2.8,
-    "targets": 5.2,
+    "receiving_yards": 38.3,
+    "receptions": 2.6,
+    "targets": 4.6,
     "carries": 0.0,
-    "games_played": 6
+    "games_played": 7
   },
   {
     "player_id": "00-0039740",
@@ -16117,7 +16351,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0039741",
@@ -16130,7 +16364,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039742",
@@ -16182,7 +16416,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0039746",
@@ -16190,12 +16424,12 @@
     "position": "RB",
     "team": "PHI",
     "passing_yards": 0.0,
-    "rushing_yards": 11.0,
-    "receiving_yards": 5.2,
-    "receptions": 0.8,
+    "rushing_yards": 16.0,
+    "receiving_yards": 4.4,
+    "receptions": 0.7,
     "targets": 1.3,
-    "carries": 4.0,
-    "games_played": 6
+    "carries": 4.9,
+    "games_played": 7
   },
   {
     "player_id": "00-0039749",
@@ -16208,7 +16442,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0039750",
@@ -16221,7 +16455,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0039751",
@@ -16247,7 +16481,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0039753",
@@ -16260,7 +16494,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0039763",
@@ -16299,7 +16533,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0039774",
@@ -16312,7 +16546,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039776",
@@ -16325,7 +16559,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0039789",
@@ -16338,7 +16572,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0039790",
@@ -16373,11 +16607,11 @@
     "team": "BAL",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 18.2,
-    "receptions": 0.8,
-    "targets": 1.7,
+    "receiving_yards": 23.7,
+    "receptions": 0.9,
+    "targets": 1.6,
     "carries": 0.0,
-    "games_played": 6
+    "games_played": 7
   },
   {
     "player_id": "00-0039793",
@@ -16398,12 +16632,12 @@
     "position": "RB",
     "team": "NYJ",
     "passing_yards": 0.0,
-    "rushing_yards": 64.8,
-    "receiving_yards": 10.6,
-    "receptions": 1.9,
-    "targets": 2.4,
+    "rushing_yards": 63.9,
+    "receiving_yards": 11.4,
+    "receptions": 1.8,
+    "targets": 2.3,
     "carries": 13.1,
-    "games_played": 11
+    "games_played": 12
   },
   {
     "player_id": "00-0039795",
@@ -16424,12 +16658,12 @@
     "position": "RB",
     "team": "BAL",
     "passing_yards": 0.0,
-    "rushing_yards": 3.0,
+    "rushing_yards": 2.7,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
-    "carries": 0.8,
-    "games_played": 8
+    "carries": 0.7,
+    "games_played": 9
   },
   {
     "player_id": "00-0039798",
@@ -16437,12 +16671,12 @@
     "position": "RB",
     "team": "NYJ",
     "passing_yards": 0.0,
-    "rushing_yards": 4.4,
-    "receiving_yards": 6.8,
+    "rushing_yards": 4.0,
+    "receiving_yards": 6.2,
     "receptions": 0.5,
-    "targets": 0.6,
-    "carries": 1.5,
-    "games_played": 10
+    "targets": 0.5,
+    "carries": 1.4,
+    "games_played": 11
   },
   {
     "player_id": "00-0039807",
@@ -16489,12 +16723,12 @@
     "position": "RB",
     "team": "GB",
     "passing_yards": 0.0,
-    "rushing_yards": 18.0,
-    "receiving_yards": 11.7,
-    "receptions": 1.8,
-    "targets": 2.2,
-    "carries": 6.8,
-    "games_played": 9
+    "rushing_yards": 17.2,
+    "receiving_yards": 11.1,
+    "receptions": 1.7,
+    "targets": 2.1,
+    "carries": 6.2,
+    "games_played": 10
   },
   {
     "player_id": "00-0039812",
@@ -16507,7 +16741,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0039813",
@@ -16520,7 +16754,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039814",
@@ -16555,11 +16789,11 @@
     "team": "IND",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 11.5,
-    "receptions": 0.6,
-    "targets": 1.0,
+    "receiving_yards": 17.0,
+    "receptions": 0.7,
+    "targets": 1.1,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0039817",
@@ -16624,7 +16858,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039826",
@@ -16637,7 +16871,20 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
+  },
+  {
+    "player_id": "00-0039827",
+    "player_display_name": "Hunter Nourzad",
+    "position": "C",
+    "team": "KC",
+    "passing_yards": 0.0,
+    "rushing_yards": 0.0,
+    "receiving_yards": 0.0,
+    "receptions": 0.0,
+    "targets": 0.0,
+    "carries": 0.0,
+    "games_played": 1
   },
   {
     "player_id": "00-0039828",
@@ -16702,7 +16949,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0039835",
@@ -16741,7 +16988,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0039840",
@@ -16754,7 +17001,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039841",
@@ -16767,7 +17014,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039842",
@@ -16793,7 +17040,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0039846",
@@ -16841,11 +17088,11 @@
     "team": "HOU",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 20.0,
-    "receptions": 2.0,
-    "targets": 3.7,
+    "receiving_yards": 30.8,
+    "receptions": 2.5,
+    "targets": 3.8,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0039850",
@@ -16923,7 +17170,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0039859",
@@ -16936,7 +17183,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039860",
@@ -16949,7 +17196,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039861",
@@ -16962,7 +17209,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0039862",
@@ -17001,7 +17248,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039868",
@@ -17009,12 +17256,12 @@
     "position": "WR",
     "team": "DEN",
     "passing_yards": 0.0,
-    "rushing_yards": 0.6,
-    "receiving_yards": 11.1,
+    "rushing_yards": 0.5,
+    "receiving_yards": 10.1,
     "receptions": 1.0,
-    "targets": 1.9,
+    "targets": 1.8,
     "carries": 0.1,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0039871",
@@ -17040,7 +17287,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039873",
@@ -17053,7 +17300,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039874",
@@ -17061,12 +17308,12 @@
     "position": "RB",
     "team": "MIA",
     "passing_yards": 0.0,
-    "rushing_yards": 6.1,
-    "receiving_yards": 2.1,
-    "receptions": 0.2,
-    "targets": 0.5,
-    "carries": 3.8,
-    "games_played": 8
+    "rushing_yards": 5.4,
+    "receiving_yards": 2.0,
+    "receptions": 0.3,
+    "targets": 0.6,
+    "carries": 3.6,
+    "games_played": 9
   },
   {
     "player_id": "00-0039875",
@@ -17075,11 +17322,11 @@
     "team": "BUF",
     "passing_yards": 0.0,
     "rushing_yards": 6.1,
-    "receiving_yards": 5.1,
+    "receiving_yards": 4.6,
     "receptions": 0.4,
     "targets": 0.7,
-    "carries": 1.9,
-    "games_played": 9
+    "carries": 2.1,
+    "games_played": 10
   },
   {
     "player_id": "00-0039879",
@@ -17099,13 +17346,13 @@
     "player_display_name": "Malik Washington",
     "position": "WR",
     "team": "MIA",
-    "passing_yards": 3.4,
-    "rushing_yards": 4.9,
-    "receiving_yards": 43.0,
-    "receptions": 3.9,
-    "targets": 5.7,
-    "carries": 1.1,
-    "games_played": 10
+    "passing_yards": 3.1,
+    "rushing_yards": 4.5,
+    "receiving_yards": 40.3,
+    "receptions": 3.7,
+    "targets": 5.4,
+    "carries": 1.0,
+    "games_played": 11
   },
   {
     "player_id": "00-0039882",
@@ -17131,7 +17378,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0039888",
@@ -17144,7 +17391,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039889",
@@ -17157,7 +17404,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039890",
@@ -17166,11 +17413,11 @@
     "team": "NYJ",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 50.6,
+    "receiving_yards": 52.4,
     "receptions": 3.0,
-    "targets": 6.4,
+    "targets": 6.1,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0039893",
@@ -17179,11 +17426,11 @@
     "team": "JAX",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 18.2,
-    "receptions": 1.6,
-    "targets": 3.1,
+    "receiving_yards": 17.1,
+    "receptions": 1.5,
+    "targets": 3.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0039894",
@@ -17192,11 +17439,11 @@
     "team": "KC",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 31.6,
-    "receptions": 3.5,
-    "targets": 5.4,
+    "receiving_yards": 28.7,
+    "receptions": 3.2,
+    "targets": 5.2,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039895",
@@ -17261,7 +17508,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0039901",
@@ -17270,11 +17517,11 @@
     "team": "BUF",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 33.2,
-    "receptions": 2.6,
-    "targets": 4.0,
+    "receiving_yards": 30.2,
+    "receptions": 2.4,
+    "targets": 3.7,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039904",
@@ -17352,7 +17599,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0039912",
@@ -17398,26 +17645,26 @@
     "player_display_name": "Michael Penix Jr.",
     "position": "QB",
     "team": "ATL",
-    "passing_yards": 216.2,
-    "rushing_yards": 11.8,
+    "passing_yards": 211.7,
+    "rushing_yards": 12.3,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
-    "carries": 3.0,
-    "games_played": 8
+    "carries": 3.3,
+    "games_played": 9
   },
   {
     "player_id": "00-0039918",
     "player_display_name": "Caleb Williams",
     "position": "QB",
     "team": "CHI",
-    "passing_yards": 246.7,
-    "rushing_yards": 22.3,
+    "passing_yards": 259.0,
+    "rushing_yards": 21.4,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
-    "carries": 5.0,
-    "games_played": 7
+    "carries": 4.8,
+    "games_played": 8
   },
   {
     "player_id": "00-0039919",
@@ -17426,11 +17673,11 @@
     "team": "CHI",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 57.3,
-    "receptions": 3.6,
-    "targets": 5.5,
+    "receiving_yards": 60.0,
+    "receptions": 3.8,
+    "targets": 5.8,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039920",
@@ -17450,13 +17697,13 @@
     "player_display_name": "J.J. McCarthy",
     "position": "QB",
     "team": "NYG",
-    "passing_yards": 181.3,
-    "rushing_yards": 19.7,
+    "passing_yards": 193.7,
+    "rushing_yards": 16.7,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
-    "carries": 3.7,
-    "games_played": 6
+    "carries": 3.6,
+    "games_played": 7
   },
   {
     "player_id": "00-0039924",
@@ -17469,7 +17716,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0039925",
@@ -17508,7 +17755,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0040007",
@@ -17534,7 +17781,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0040009",
@@ -17542,12 +17789,12 @@
     "position": "WR",
     "team": "GB",
     "passing_yards": 0.0,
-    "rushing_yards": 8.8,
-    "receiving_yards": 27.2,
-    "receptions": 2.6,
+    "rushing_yards": 10.3,
+    "receiving_yards": 23.2,
+    "receptions": 2.3,
     "targets": 3.0,
-    "carries": 1.6,
-    "games_played": 5
+    "carries": 1.7,
+    "games_played": 6
   },
   {
     "player_id": "00-0040010",
@@ -17560,7 +17807,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040011",
@@ -17573,7 +17820,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0040013",
@@ -17593,13 +17840,13 @@
     "player_display_name": "Kyle McCord",
     "position": "QB",
     "team": "MIA",
-    "passing_yards": 155.5,
-    "rushing_yards": 6.5,
+    "passing_yards": 176.3,
+    "rushing_yards": 8.0,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
-    "carries": 2.0,
-    "games_played": 2
+    "carries": 1.7,
+    "games_played": 3
   },
   {
     "player_id": "00-0040020",
@@ -17612,7 +17859,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0040023",
@@ -17634,11 +17881,11 @@
     "team": "PHI",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 25.9,
-    "receptions": 1.7,
-    "targets": 3.7,
+    "receiving_yards": 24.8,
+    "receptions": 1.6,
+    "targets": 3.5,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040041",
@@ -17664,7 +17911,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0040045",
@@ -17677,7 +17924,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0040056",
@@ -17729,7 +17976,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0040068",
@@ -17755,7 +18002,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0040070",
@@ -17855,11 +18102,11 @@
     "team": "KC",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 5.4,
-    "receptions": 0.6,
-    "targets": 1.0,
+    "receiving_yards": 4.8,
+    "receptions": 0.5,
+    "targets": 0.9,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0040089",
@@ -17898,7 +18145,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0040104",
@@ -17911,7 +18158,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0040108",
@@ -17937,7 +18184,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0040122",
@@ -17963,7 +18210,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0040124",
@@ -17989,7 +18236,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0040126",
@@ -17998,11 +18245,11 @@
     "team": "CHI",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 39.2,
-    "receptions": 4.0,
-    "targets": 6.0,
+    "receiving_yards": 36.1,
+    "receptions": 3.7,
+    "targets": 5.5,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040127",
@@ -18015,7 +18262,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0040128",
@@ -18023,12 +18270,12 @@
     "position": "TE",
     "team": "IND",
     "passing_yards": 0.0,
-    "rushing_yards": 1.0,
-    "receiving_yards": 33.1,
-    "receptions": 4.6,
-    "targets": 6.8,
+    "rushing_yards": 0.9,
+    "receiving_yards": 36.1,
+    "receptions": 4.7,
+    "targets": 7.0,
     "carries": 0.4,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0040129",
@@ -18067,7 +18314,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0040133",
@@ -18080,7 +18327,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 11
+    "games_played": 12
   },
   {
     "player_id": "00-0040134",
@@ -18088,12 +18335,12 @@
     "position": "WR",
     "team": "DEN",
     "passing_yards": 0.0,
-    "rushing_yards": 2.7,
-    "receiving_yards": 36.8,
-    "receptions": 2.7,
-    "targets": 3.5,
-    "carries": 0.2,
-    "games_played": 6
+    "rushing_yards": 2.3,
+    "receiving_yards": 37.6,
+    "receptions": 2.9,
+    "targets": 4.0,
+    "carries": 0.1,
+    "games_played": 7
   },
   {
     "player_id": "00-0040136",
@@ -18145,7 +18392,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0040140",
@@ -18158,7 +18405,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0040141",
@@ -18171,7 +18418,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0040142",
@@ -18179,12 +18426,12 @@
     "position": "RB",
     "team": "GB",
     "passing_yards": 0.0,
-    "rushing_yards": 26.8,
-    "receiving_yards": 1.2,
-    "receptions": 0.1,
-    "targets": 0.4,
-    "carries": 6.5,
-    "games_played": 8
+    "rushing_yards": 25.2,
+    "receiving_yards": 3.2,
+    "receptions": 0.2,
+    "targets": 0.6,
+    "carries": 6.7,
+    "games_played": 9
   },
   {
     "player_id": "00-0040143",
@@ -18262,7 +18509,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040149",
@@ -18275,7 +18522,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0040150",
@@ -18322,12 +18569,12 @@
     "position": "WR",
     "team": "MIN",
     "passing_yards": 0.0,
-    "rushing_yards": 0.0,
-    "receiving_yards": 19.3,
-    "receptions": 2.0,
-    "targets": 4.0,
-    "carries": 0.0,
-    "games_played": 6
+    "rushing_yards": 1.6,
+    "receiving_yards": 16.6,
+    "receptions": 1.7,
+    "targets": 3.6,
+    "carries": 0.1,
+    "games_played": 7
   },
   {
     "player_id": "00-0040155",
@@ -18340,7 +18587,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0040156",
@@ -18366,7 +18613,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040158",
@@ -18405,7 +18652,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0040162",
@@ -18457,7 +18704,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0040168",
@@ -18470,7 +18717,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040169",
@@ -18492,11 +18739,11 @@
     "team": "TEN",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 31.7,
+    "receiving_yards": 31.4,
     "receptions": 2.1,
     "targets": 3.9,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040171",
@@ -18535,7 +18782,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0040174",
@@ -18587,7 +18834,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040179",
@@ -18595,12 +18842,12 @@
     "position": "RB",
     "team": "IND",
     "passing_yards": 0.0,
-    "rushing_yards": 24.0,
-    "receiving_yards": 5.5,
-    "receptions": 0.5,
-    "targets": 0.5,
-    "carries": 3.5,
-    "games_played": 2
+    "rushing_yards": 16.7,
+    "receiving_yards": 3.7,
+    "receptions": 0.3,
+    "targets": 0.3,
+    "carries": 2.7,
+    "games_played": 3
   },
   {
     "player_id": "00-0040181",
@@ -18626,7 +18873,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0040183",
@@ -18691,7 +18938,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0040189",
@@ -18717,7 +18964,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0040193",
@@ -18764,12 +19011,12 @@
     "position": "RB",
     "team": "MIA",
     "passing_yards": 0.0,
-    "rushing_yards": 67.6,
-    "receiving_yards": 6.7,
-    "receptions": 1.4,
-    "targets": 2.0,
-    "carries": 15.3,
-    "games_played": 9
+    "rushing_yards": 67.3,
+    "receiving_yards": 10.8,
+    "receptions": 2.0,
+    "targets": 2.5,
+    "carries": 15.4,
+    "games_played": 10
   },
   {
     "player_id": "00-0040199",
@@ -18808,7 +19055,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0040204",
@@ -18847,7 +19094,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0040208",
@@ -18855,12 +19102,12 @@
     "position": "RB",
     "team": "CIN",
     "passing_yards": 0.0,
-    "rushing_yards": 2.2,
+    "rushing_yards": 2.0,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
-    "carries": 0.8,
-    "games_played": 8
+    "carries": 0.7,
+    "games_played": 9
   },
   {
     "player_id": "00-0040209",
@@ -18873,7 +19120,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0040213",
@@ -18964,7 +19211,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040225",
@@ -18973,11 +19220,11 @@
     "team": "NYG",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 14.5,
-    "receptions": 0.5,
-    "targets": 0.5,
+    "receiving_yards": 12.3,
+    "receptions": 0.7,
+    "targets": 1.0,
     "carries": 0.0,
-    "games_played": 2
+    "games_played": 3
   },
   {
     "player_id": "00-0040227",
@@ -18990,7 +19237,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0040228",
@@ -19029,7 +19276,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0040234",
@@ -19055,7 +19302,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0040236",
@@ -19063,12 +19310,12 @@
     "position": "RB",
     "team": "CHI",
     "passing_yards": 0.0,
-    "rushing_yards": 68.4,
-    "receiving_yards": 7.8,
+    "rushing_yards": 59.5,
+    "receiving_yards": 8.8,
     "receptions": 1.0,
-    "targets": 1.2,
-    "carries": 13.6,
-    "games_played": 5
+    "targets": 1.3,
+    "carries": 12.7,
+    "games_played": 6
   },
   {
     "player_id": "00-0040237",
@@ -19089,12 +19336,12 @@
     "position": "RB",
     "team": "JAX",
     "passing_yards": 0.0,
-    "rushing_yards": 0.1,
-    "receiving_yards": 0.9,
-    "receptions": 0.3,
-    "targets": 1.0,
-    "carries": 0.1,
-    "games_played": 9
+    "rushing_yards": 0.2,
+    "receiving_yards": 1.8,
+    "receptions": 0.5,
+    "targets": 1.1,
+    "carries": 0.2,
+    "games_played": 10
   },
   {
     "player_id": "00-0040242",
@@ -19175,6 +19422,19 @@
     "games_played": 10
   },
   {
+    "player_id": "00-0040259",
+    "player_display_name": "Gage Larvadain",
+    "position": "WR",
+    "team": "BAL",
+    "passing_yards": 0.0,
+    "rushing_yards": 0.0,
+    "receiving_yards": 0.0,
+    "receptions": 0.0,
+    "targets": 0.0,
+    "carries": 0.0,
+    "games_played": 1
+  },
+  {
     "player_id": "00-0040261",
     "player_display_name": "Easton Mascarenas-Arnold",
     "position": "LB",
@@ -19222,9 +19482,9 @@
     "rushing_yards": 0.0,
     "receiving_yards": 0.1,
     "receptions": 0.1,
-    "targets": 0.3,
+    "targets": 0.4,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0040279",
@@ -19298,11 +19558,11 @@
     "team": "KC",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 9.8,
-    "receptions": 0.5,
-    "targets": 1.0,
+    "receiving_yards": 8.4,
+    "receptions": 0.4,
+    "targets": 0.9,
     "carries": 0.0,
-    "games_played": 6
+    "games_played": 7
   },
   {
     "player_id": "00-0040311",
@@ -19354,7 +19614,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0040331",
@@ -19380,7 +19640,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0040342",
@@ -19406,7 +19666,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 2
+    "games_played": 3
   },
   {
     "player_id": "00-0040352",
@@ -19420,6 +19680,19 @@
     "targets": 0.0,
     "carries": 0.0,
     "games_played": 4
+  },
+  {
+    "player_id": "00-0040359",
+    "player_display_name": "Jacob Bayer",
+    "position": "C",
+    "team": "CIN",
+    "passing_yards": 0.0,
+    "rushing_yards": 0.0,
+    "receiving_yards": 0.0,
+    "receptions": 0.0,
+    "targets": 0.0,
+    "carries": 0.0,
+    "games_played": 1
   },
   {
     "player_id": "00-0040363",
@@ -19549,7 +19822,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0040422",
@@ -19597,11 +19870,11 @@
     "team": "ATL",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 0.0,
-    "receptions": 0.0,
-    "targets": 2.0,
+    "receiving_yards": 3.0,
+    "receptions": 0.5,
+    "targets": 1.5,
     "carries": 0.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0040434",
@@ -19614,7 +19887,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 6
+    "games_played": 7
   },
   {
     "player_id": "00-0040449",
@@ -19627,7 +19900,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0040458",
@@ -19731,7 +20004,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0040500",
@@ -19770,7 +20043,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 2
+    "games_played": 3
   },
   {
     "player_id": "00-0040506",
@@ -19778,12 +20051,12 @@
     "position": "WR",
     "team": "MIN",
     "passing_yards": 0.0,
-    "rushing_yards": 1.4,
-    "receiving_yards": 10.7,
-    "receptions": 1.2,
+    "rushing_yards": 1.3,
+    "receiving_yards": 9.7,
+    "receptions": 1.1,
     "targets": 1.7,
     "carries": 0.2,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040507",
@@ -19796,7 +20069,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0040509",
@@ -19805,11 +20078,11 @@
     "team": "MIN",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 10.2,
+    "receiving_yards": 10.6,
     "receptions": 0.8,
     "targets": 1.0,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0040522",
@@ -19818,11 +20091,11 @@
     "team": "TEN",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 12.0,
-    "receptions": 1.3,
-    "targets": 1.3,
+    "receiving_yards": 10.8,
+    "receptions": 1.2,
+    "targets": 1.5,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0040534",
@@ -19869,12 +20142,12 @@
     "position": "RB",
     "team": "KC",
     "passing_yards": 0.0,
-    "rushing_yards": 4.5,
+    "rushing_yards": 3.0,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
-    "carries": 1.5,
-    "games_played": 2
+    "carries": 1.0,
+    "games_played": 3
   },
   {
     "player_id": "00-0040556",
@@ -19978,7 +20251,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0040582",
@@ -19999,12 +20272,12 @@
     "position": "RB",
     "team": "HOU",
     "passing_yards": 0.0,
-    "rushing_yards": 43.4,
-    "receiving_yards": 12.6,
-    "receptions": 1.8,
-    "targets": 2.4,
-    "carries": 11.9,
-    "games_played": 9
+    "rushing_yards": 40.4,
+    "receiving_yards": 14.8,
+    "receptions": 2.0,
+    "targets": 2.9,
+    "carries": 11.4,
+    "games_played": 10
   },
   {
     "player_id": "00-0040584",
@@ -20013,11 +20286,11 @@
     "team": "TEN",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 21.9,
+    "receiving_yards": 22.2,
     "receptions": 2.6,
     "targets": 3.7,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0040585",
@@ -20065,11 +20338,11 @@
     "team": "LA",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 27.0,
-    "receptions": 1.6,
-    "targets": 3.0,
+    "receiving_yards": 31.2,
+    "receptions": 1.8,
+    "targets": 3.2,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0040597",
@@ -20117,11 +20390,11 @@
     "team": "PIT",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 61.0,
-    "receptions": 6.0,
-    "targets": 7.0,
+    "receiving_yards": 30.5,
+    "receptions": 3.0,
+    "targets": 3.5,
     "carries": 0.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0040621",
@@ -20147,7 +20420,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0040634",
@@ -20160,7 +20433,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0040636",
@@ -20173,7 +20446,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0040639",
@@ -20199,7 +20472,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040641",
@@ -20225,7 +20498,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0040643",
@@ -20238,7 +20511,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040644",
@@ -20273,11 +20546,11 @@
     "team": "KC",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 6.3,
+    "receiving_yards": 6.2,
     "receptions": 0.8,
     "targets": 1.5,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040647",
@@ -20316,7 +20589,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040655",
@@ -20329,7 +20602,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0040660",
@@ -20368,7 +20641,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0040663",
@@ -20402,12 +20675,12 @@
     "position": "WR",
     "team": "GB",
     "passing_yards": 0.0,
-    "rushing_yards": 0.6,
-    "receiving_yards": 85.3,
-    "receptions": 5.8,
-    "targets": 10.1,
+    "rushing_yards": 0.5,
+    "receiving_yards": 81.1,
+    "receptions": 5.4,
+    "targets": 9.6,
     "carries": 0.1,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040668",
@@ -20429,11 +20702,11 @@
     "team": "DET",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 25.0,
-    "receptions": 1.4,
-    "targets": 3.4,
+    "receiving_yards": 22.5,
+    "receptions": 1.3,
+    "targets": 3.2,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0040670",
@@ -20446,7 +20719,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040672",
@@ -20459,20 +20732,20 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0040676",
     "player_display_name": "Cam Ward",
     "position": "QB",
     "team": "TEN",
-    "passing_yards": 196.2,
-    "rushing_yards": 15.4,
+    "passing_yards": 201.4,
+    "rushing_yards": 17.9,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
-    "carries": 3.1,
-    "games_played": 10
+    "carries": 3.5,
+    "games_played": 11
   },
   {
     "player_id": "00-0040677",
@@ -20485,7 +20758,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040678",
@@ -20498,7 +20771,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0040679",
@@ -20550,7 +20823,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 11
+    "games_played": 12
   },
   {
     "player_id": "00-0040689",
@@ -20563,7 +20836,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 6
+    "games_played": 7
   },
   {
     "player_id": "00-0040691",
@@ -20589,7 +20862,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 6
+    "games_played": 7
   },
   {
     "player_id": "00-0040699",
@@ -20610,12 +20883,12 @@
     "position": "WR",
     "team": "TEN",
     "passing_yards": 0.0,
-    "rushing_yards": 0.9,
-    "receiving_yards": 20.9,
-    "receptions": 1.9,
-    "targets": 2.3,
-    "carries": 0.2,
-    "games_played": 10
+    "rushing_yards": 1.0,
+    "receiving_yards": 21.5,
+    "receptions": 2.3,
+    "targets": 2.8,
+    "carries": 0.3,
+    "games_played": 11
   },
   {
     "player_id": "00-0040706",
@@ -20641,7 +20914,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0040709",
@@ -20654,7 +20927,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040710",
@@ -20667,7 +20940,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040711",
@@ -20688,12 +20961,12 @@
     "position": "RB",
     "team": "NYG",
     "passing_yards": 0.0,
-    "rushing_yards": 66.2,
-    "receiving_yards": 16.8,
-    "receptions": 2.1,
-    "targets": 3.0,
-    "carries": 16.2,
-    "games_played": 8
+    "rushing_yards": 64.8,
+    "receiving_yards": 16.0,
+    "receptions": 2.0,
+    "targets": 2.8,
+    "carries": 15.9,
+    "games_played": 9
   },
   {
     "player_id": "00-0040716",
@@ -20714,12 +20987,12 @@
     "position": "CB",
     "team": "JAX",
     "passing_yards": 0.0,
-    "rushing_yards": 2.0,
-    "receiving_yards": 9.4,
-    "receptions": 1.0,
-    "targets": 1.1,
-    "carries": 0.4,
-    "games_played": 10
+    "rushing_yards": 2.6,
+    "receiving_yards": 11.2,
+    "receptions": 1.1,
+    "targets": 1.2,
+    "carries": 0.5,
+    "games_played": 11
   },
   {
     "player_id": "00-0040719",
@@ -20758,7 +21031,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040723",
@@ -20771,7 +21044,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0040724",
@@ -20797,7 +21070,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0040726",
@@ -20909,12 +21182,12 @@
     "position": "WR",
     "team": "CHI",
     "passing_yards": 0.0,
-    "rushing_yards": 3.2,
-    "receiving_yards": 65.4,
-    "receptions": 5.1,
+    "rushing_yards": 3.0,
+    "receiving_yards": 63.5,
+    "receptions": 4.9,
     "targets": 6.9,
     "carries": 0.9,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040736",
@@ -20923,11 +21196,11 @@
     "team": "NYJ",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 24.0,
+    "receiving_yards": 26.9,
     "receptions": 3.0,
-    "targets": 3.9,
+    "targets": 3.8,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0040737",
@@ -20953,7 +21226,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040739",
@@ -21012,13 +21285,13 @@
     "player_display_name": "Tyler Shough",
     "position": "QB",
     "team": "NO",
-    "passing_yards": 239.5,
-    "rushing_yards": 22.1,
+    "passing_yards": 239.4,
+    "rushing_yards": 21.6,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 4.3,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040744",
@@ -21031,7 +21304,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 11
+    "games_played": 12
   },
   {
     "player_id": "00-0040745",
@@ -21070,7 +21343,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040751",
@@ -21096,7 +21369,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0040756",
@@ -21156,12 +21429,12 @@
     "position": "WR",
     "team": "CIN",
     "passing_yards": 0.0,
-    "rushing_yards": 2.6,
-    "receiving_yards": 24.4,
-    "receptions": 2.1,
-    "targets": 3.0,
+    "rushing_yards": 2.4,
+    "receiving_yards": 23.4,
+    "receptions": 2.0,
+    "targets": 2.8,
     "carries": 0.2,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040865",
@@ -21174,7 +21447,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 11
+    "games_played": 12
   },
   {
     "player_id": "00-0040866",
@@ -21196,11 +21469,11 @@
     "team": "PHI",
     "passing_yards": 0.0,
     "rushing_yards": -0.5,
-    "receiving_yards": 31.5,
-    "receptions": 3.8,
+    "receiving_yards": 33.3,
+    "receptions": 3.9,
     "targets": 5.7,
     "carries": 0.1,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040868",
@@ -21226,7 +21499,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040870",
@@ -21291,7 +21564,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040878",
@@ -21313,11 +21586,11 @@
     "team": "BAL",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 12.4,
-    "receptions": 1.1,
-    "targets": 1.4,
+    "receiving_yards": 15.5,
+    "receptions": 1.2,
+    "targets": 1.6,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0040880",
@@ -21330,7 +21603,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0040884",
@@ -21364,12 +21637,12 @@
     "position": "RB",
     "team": "TEN",
     "passing_yards": 0.0,
-    "rushing_yards": 6.0,
+    "rushing_yards": 5.0,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
-    "carries": 3.5,
-    "games_played": 2
+    "carries": 2.7,
+    "games_played": 3
   },
   {
     "player_id": "00-0040887",
@@ -21406,9 +21679,22 @@
     "rushing_yards": 0.0,
     "receiving_yards": 18.8,
     "receptions": 1.1,
-    "targets": 2.2,
+    "targets": 2.1,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
+  },
+  {
+    "player_id": "00-0040892",
+    "player_display_name": "Jackie Marshall",
+    "position": "DT",
+    "team": "TEN",
+    "passing_yards": 0.0,
+    "rushing_yards": 0.0,
+    "receiving_yards": 0.0,
+    "receptions": 0.0,
+    "targets": 0.0,
+    "carries": 0.0,
+    "games_played": 1
   },
   {
     "player_id": "00-0040894",
@@ -21434,7 +21720,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 11
+    "games_played": 12
   },
   {
     "player_id": "00-0040899",
@@ -21447,7 +21733,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0040905",
@@ -21460,7 +21746,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0040908",
@@ -21499,7 +21785,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 2
+    "games_played": 3
   },
   {
     "player_id": "00-0040928",
@@ -21521,11 +21807,11 @@
     "team": "DAL",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 0.0,
-    "receptions": 0.0,
-    "targets": 0.0,
+    "receiving_yards": 6.3,
+    "receptions": 0.3,
+    "targets": 0.3,
     "carries": 0.0,
-    "games_played": 2
+    "games_played": 3
   },
   {
     "player_id": "00-0040934",
@@ -21547,11 +21833,11 @@
     "team": "GB",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 8.3,
-    "receptions": 0.7,
+    "receiving_yards": 7.5,
+    "receptions": 0.6,
     "targets": 1.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0040957",
@@ -21564,7 +21850,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0040959",
@@ -21572,12 +21858,12 @@
     "position": "RB",
     "team": "KC",
     "passing_yards": 0.0,
-    "rushing_yards": 10.3,
+    "rushing_yards": 7.8,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
-    "carries": 2.7,
-    "games_played": 3
+    "carries": 2.0,
+    "games_played": 4
   },
   {
     "player_id": "00-0040967",
@@ -21603,7 +21889,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0040981",
@@ -21637,12 +21923,12 @@
     "position": "RB",
     "team": "KC",
     "passing_yards": 0.0,
-    "rushing_yards": 31.7,
-    "receiving_yards": 34.5,
-    "receptions": 2.4,
-    "targets": 2.7,
-    "carries": 7.1,
-    "games_played": 10
+    "rushing_yards": 35.4,
+    "receiving_yards": 33.5,
+    "receptions": 2.5,
+    "targets": 2.8,
+    "carries": 8.0,
+    "games_played": 11
   },
   {
     "player_id": "00-0041019",
@@ -21668,7 +21954,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0041027",
@@ -21702,12 +21988,12 @@
     "position": "WR",
     "team": "NO",
     "passing_yards": 0.0,
-    "rushing_yards": 1.3,
-    "receiving_yards": 38.7,
-    "receptions": 5.3,
-    "targets": 6.7,
-    "carries": 0.3,
-    "games_played": 3
+    "rushing_yards": 1.0,
+    "receiving_yards": 38.5,
+    "receptions": 4.8,
+    "targets": 6.8,
+    "carries": 0.2,
+    "games_played": 4
   },
   {
     "player_id": "00-0041030",
@@ -21741,12 +22027,12 @@
     "position": "TE",
     "team": "NYJ",
     "passing_yards": 0.0,
-    "rushing_yards": 0.3,
-    "receiving_yards": 24.4,
-    "receptions": 2.3,
-    "targets": 3.3,
+    "rushing_yards": 0.2,
+    "receiving_yards": 23.1,
+    "receptions": 2.2,
+    "targets": 3.2,
     "carries": 0.1,
-    "games_played": 11
+    "games_played": 12
   },
   {
     "player_id": "00-0041033",
@@ -21785,7 +22071,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0041037",
@@ -21811,7 +22097,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0041039",
@@ -21824,7 +22110,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0041040",
@@ -21846,11 +22132,11 @@
     "team": "NO",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 3.7,
-    "receptions": 0.7,
-    "targets": 0.7,
+    "receiving_yards": 3.2,
+    "receptions": 0.6,
+    "targets": 0.8,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0041042",
@@ -21859,11 +22145,11 @@
     "team": "NYG",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 37.5,
-    "receptions": 2.4,
-    "targets": 4.4,
+    "receiving_yards": 46.8,
+    "receptions": 2.5,
+    "targets": 4.7,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0041043",
@@ -21876,7 +22162,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0041044",
@@ -21915,7 +22201,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0041048",
@@ -21954,7 +22240,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 6
+    "games_played": 7
   },
   {
     "player_id": "00-0041051",
@@ -21962,12 +22248,12 @@
     "position": "WR",
     "team": "CHI",
     "passing_yards": 0.0,
-    "rushing_yards": 4.6,
-    "receiving_yards": 12.2,
-    "receptions": 1.0,
-    "targets": 1.4,
+    "rushing_yards": 4.1,
+    "receiving_yards": 11.0,
+    "receptions": 0.9,
+    "targets": 1.3,
     "carries": 0.2,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0041052",
@@ -22061,6 +22347,19 @@
     "games_played": 4
   },
   {
+    "player_id": "00-0041059",
+    "player_display_name": "Wesley Williams",
+    "position": "DE",
+    "team": "JAX",
+    "passing_yards": 0.0,
+    "rushing_yards": 0.0,
+    "receiving_yards": 0.0,
+    "receptions": 0.0,
+    "targets": 0.0,
+    "carries": 0.0,
+    "games_played": 1
+  },
+  {
     "player_id": "00-0041060",
     "player_display_name": "Malik Muhammad",
     "position": "CB",
@@ -22071,7 +22370,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0041063",
@@ -22123,7 +22422,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0041067",
@@ -22158,11 +22457,11 @@
     "team": "CIN",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 4.3,
+    "receiving_yards": 3.5,
     "receptions": 1.0,
-    "targets": 1.3,
+    "targets": 1.2,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0041070",
@@ -22253,7 +22552,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0041081",
@@ -22264,9 +22563,22 @@
     "rushing_yards": 0.0,
     "receiving_yards": 0.0,
     "receptions": 0.0,
-    "targets": 0.7,
+    "targets": 0.5,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
+  },
+  {
+    "player_id": "00-0041083",
+    "player_display_name": "Charles Demmings",
+    "position": "CB",
+    "team": "MIN",
+    "passing_yards": 0.0,
+    "rushing_yards": 0.0,
+    "receiving_yards": 0.0,
+    "receptions": 0.0,
+    "targets": 0.0,
+    "carries": 0.0,
+    "games_played": 1
   },
   {
     "player_id": "00-0041084",
@@ -22275,11 +22587,24 @@
     "team": "JAX",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 10.3,
-    "receptions": 1.3,
-    "targets": 1.3,
+    "receiving_yards": 7.8,
+    "receptions": 1.0,
+    "targets": 1.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
+  },
+  {
+    "player_id": "00-0041085",
+    "player_display_name": "Keyshaun Elliott",
+    "position": "LB",
+    "team": "CHI",
+    "passing_yards": 0.0,
+    "rushing_yards": 0.0,
+    "receiving_yards": 0.0,
+    "receptions": 0.0,
+    "targets": 0.0,
+    "carries": 0.0,
+    "games_played": 1
   },
   {
     "player_id": "00-0041086",
@@ -22357,7 +22682,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0041096",
@@ -22366,11 +22691,11 @@
     "team": "MIA",
     "passing_yards": 0.0,
     "rushing_yards": -0.2,
-    "receiving_yards": 10.5,
-    "receptions": 0.5,
-    "targets": 0.5,
-    "carries": 0.5,
-    "games_played": 4
+    "receiving_yards": 8.4,
+    "receptions": 0.4,
+    "targets": 0.4,
+    "carries": 0.4,
+    "games_played": 5
   },
   {
     "player_id": "00-0041096",
@@ -22391,12 +22716,12 @@
     "position": "WR",
     "team": "NO",
     "passing_yards": 0.0,
-    "rushing_yards": -0.2,
-    "receiving_yards": 12.7,
-    "receptions": 0.6,
-    "targets": 0.6,
-    "carries": 0.4,
-    "games_played": 9
+    "rushing_yards": 0.0,
+    "receiving_yards": 11.4,
+    "receptions": 0.5,
+    "targets": 0.5,
+    "carries": 0.5,
+    "games_played": 10
   },
   {
     "player_id": "00-0041100",
@@ -22405,11 +22730,11 @@
     "team": "JAX",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 23.4,
-    "receptions": 1.5,
-    "targets": 2.4,
+    "receiving_yards": 26.5,
+    "receptions": 1.8,
+    "targets": 2.7,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0041102",
@@ -22422,7 +22747,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0041104",
@@ -22436,6 +22761,19 @@
     "targets": 0.5,
     "carries": 1.5,
     "games_played": 4
+  },
+  {
+    "player_id": "00-0041106",
+    "player_display_name": "C.J. Williams",
+    "position": "WR",
+    "team": "JAX",
+    "passing_yards": 0.0,
+    "rushing_yards": 0.0,
+    "receiving_yards": 11.0,
+    "receptions": 1.0,
+    "targets": 1.0,
+    "carries": 0.0,
+    "games_played": 1
   },
   {
     "player_id": "00-0041109",
@@ -22487,7 +22825,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0041113",
@@ -22522,11 +22860,11 @@
     "team": "CIN",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 10.5,
-    "receptions": 1.8,
-    "targets": 2.2,
+    "receiving_yards": 17.4,
+    "receptions": 2.0,
+    "targets": 2.4,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0041117",
@@ -22585,13 +22923,26 @@
     "player_display_name": "Tommy Doman Jr.",
     "position": "P",
     "team": "BUF",
-    "passing_yards": 3.0,
+    "passing_yards": 2.7,
     "rushing_yards": 0.0,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
+  },
+  {
+    "player_id": "00-0041129",
+    "player_display_name": "Jam Miller",
+    "position": "RB",
+    "team": "ATL",
+    "passing_yards": 0.0,
+    "rushing_yards": 18.0,
+    "receiving_yards": 0.0,
+    "receptions": 0.0,
+    "targets": 0.0,
+    "carries": 4.0,
+    "games_played": 1
   },
   {
     "player_id": "00-0041131",
@@ -22612,12 +22963,12 @@
     "position": "WR",
     "team": "IND",
     "passing_yards": 0.0,
-    "rushing_yards": 2.3,
-    "receiving_yards": 6.7,
+    "rushing_yards": 2.1,
+    "receiving_yards": 7.7,
     "receptions": 0.7,
-    "targets": 1.6,
+    "targets": 1.5,
     "carries": 0.3,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0041143",
@@ -22643,7 +22994,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0041148",
@@ -22669,7 +23020,20 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 6
+    "games_played": 7
+  },
+  {
+    "player_id": "00-0041162",
+    "player_display_name": "Mason Reiger",
+    "position": "LB",
+    "team": "PHI",
+    "passing_yards": 0.0,
+    "rushing_yards": 0.0,
+    "receiving_yards": 0.0,
+    "receptions": 0.0,
+    "targets": 0.0,
+    "carries": 0.0,
+    "games_played": 1
   },
   {
     "player_id": "00-0041167",
@@ -22708,7 +23072,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 6
+    "games_played": 7
   },
   {
     "player_id": "00-0041176",
@@ -22786,7 +23150,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0041227",
@@ -22825,7 +23189,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 2
+    "games_played": 3
   },
   {
     "player_id": "00-0041267",
@@ -22838,7 +23202,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0041275",
@@ -22850,6 +23214,19 @@
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
+    "carries": 0.0,
+    "games_played": 1
+  },
+  {
+    "player_id": "00-0041277",
+    "player_display_name": "Davon Booth",
+    "position": "RB",
+    "team": "IND",
+    "passing_yards": 0.0,
+    "rushing_yards": 0.0,
+    "receiving_yards": 7.0,
+    "receptions": 1.0,
+    "targets": 1.0,
     "carries": 0.0,
     "games_played": 1
   },
@@ -22942,7 +23319,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0041358",
@@ -22955,7 +23332,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0041363",
@@ -23002,12 +23379,12 @@
     "position": "RB",
     "team": "NYG",
     "passing_yards": 0.0,
-    "rushing_yards": 10.0,
+    "rushing_yards": 6.7,
     "receiving_yards": 0.0,
     "receptions": 0.0,
     "targets": 0.0,
-    "carries": 1.5,
-    "games_played": 2
+    "carries": 1.0,
+    "games_played": 3
   },
   {
     "player_id": "00-0041381",
@@ -23072,7 +23449,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0041392",
@@ -23098,7 +23475,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0041395",
@@ -23137,7 +23514,7 @@
     "receptions": 0.0,
     "targets": 0.2,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0041399",
@@ -23176,7 +23553,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0041402",
@@ -23215,7 +23592,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0041415",
@@ -23250,11 +23627,11 @@
     "team": "MIA",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 8.8,
-    "receptions": 0.8,
-    "targets": 1.2,
+    "receiving_yards": 10.6,
+    "receptions": 1.0,
+    "targets": 1.4,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0041438",
@@ -23263,11 +23640,11 @@
     "team": "TEN",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 58.9,
-    "receptions": 4.5,
-    "targets": 7.0,
+    "receiving_yards": 68.0,
+    "receptions": 4.9,
+    "targets": 7.2,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0041439",
@@ -23293,7 +23670,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 6
+    "games_played": 7
   },
   {
     "player_id": "00-0041441",
@@ -23306,7 +23683,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0041442",
@@ -23345,7 +23722,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0041445",
@@ -23410,7 +23787,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 1
+    "games_played": 2
   },
   {
     "player_id": "00-0041459",
@@ -23436,7 +23813,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0041464",
@@ -23449,7 +23826,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0041465",
@@ -23514,7 +23891,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0041471",
@@ -23536,11 +23913,11 @@
     "team": "HOU",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 20.0,
-    "receptions": 2.5,
-    "targets": 2.5,
+    "receiving_yards": 23.0,
+    "receptions": 2.0,
+    "targets": 2.0,
     "carries": 0.0,
-    "games_played": 2
+    "games_played": 3
   },
   {
     "player_id": "00-0041478",
@@ -23566,7 +23943,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0041482",
@@ -23600,12 +23977,12 @@
     "position": "WR",
     "team": "PIT",
     "passing_yards": 0.0,
-    "rushing_yards": 1.6,
-    "receiving_yards": 36.0,
-    "receptions": 4.2,
-    "targets": 6.1,
+    "rushing_yards": 1.4,
+    "receiving_yards": 38.2,
+    "receptions": 3.9,
+    "targets": 5.7,
     "carries": 0.2,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0041490",
@@ -23631,7 +24008,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0041495",
@@ -23644,7 +24021,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0041496",
@@ -23652,12 +24029,12 @@
     "position": "RB",
     "team": "DEN",
     "passing_yards": 0.0,
-    "rushing_yards": 50.3,
-    "receiving_yards": 24.3,
-    "receptions": 2.8,
-    "targets": 3.2,
-    "carries": 11.8,
-    "games_played": 6
+    "rushing_yards": 46.9,
+    "receiving_yards": 27.4,
+    "receptions": 3.6,
+    "targets": 4.1,
+    "carries": 12.3,
+    "games_played": 7
   },
   {
     "player_id": "00-0041497",
@@ -23670,7 +24047,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 6
+    "games_played": 7
   },
   {
     "player_id": "00-0041501",
@@ -23683,7 +24060,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0041502",
@@ -23705,11 +24082,11 @@
     "team": "JAX",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 19.5,
+    "receiving_yards": 17.7,
     "receptions": 1.2,
-    "targets": 1.8,
+    "targets": 1.7,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0041505",
@@ -23722,7 +24099,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 3
+    "games_played": 4
   },
   {
     "player_id": "00-0041508",
@@ -23735,7 +24112,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0041509",
@@ -23748,7 +24125,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0041511",
@@ -23800,7 +24177,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0041521",
@@ -23826,7 +24203,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0041523",
@@ -23835,11 +24212,11 @@
     "team": "MIA",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 56.7,
+    "receiving_yards": 55.8,
     "receptions": 3.4,
-    "targets": 6.4,
+    "targets": 6.8,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0041524",
@@ -23848,11 +24225,11 @@
     "team": "MIA",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 4.4,
-    "receptions": 0.6,
+    "receiving_yards": 5.8,
+    "receptions": 0.7,
     "targets": 1.2,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   },
   {
     "player_id": "00-0041525",
@@ -23860,12 +24237,12 @@
     "position": "WR",
     "team": "MIA",
     "passing_yards": 0.0,
-    "rushing_yards": 2.7,
-    "receiving_yards": 17.3,
-    "receptions": 1.4,
-    "targets": 3.2,
+    "rushing_yards": 2.4,
+    "receiving_yards": 18.0,
+    "receptions": 1.6,
+    "targets": 3.4,
     "carries": 0.2,
-    "games_played": 9
+    "games_played": 10
   },
   {
     "player_id": "00-0041527",
@@ -23878,7 +24255,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0041528",
@@ -23891,7 +24268,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0041529",
@@ -23899,12 +24276,12 @@
     "position": "WR",
     "team": "MIA",
     "passing_yards": 0.0,
-    "rushing_yards": 1.8,
-    "receiving_yards": 9.8,
+    "rushing_yards": 1.7,
+    "receiving_yards": 8.8,
     "receptions": 1.0,
-    "targets": 3.1,
-    "carries": 0.1,
-    "games_played": 9
+    "targets": 3.2,
+    "carries": 0.3,
+    "games_played": 10
   },
   {
     "player_id": "00-0041532",
@@ -23930,7 +24307,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0041534",
@@ -23969,7 +24346,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 10
+    "games_played": 11
   },
   {
     "player_id": "00-0041541",
@@ -23995,7 +24372,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0041544",
@@ -24021,7 +24398,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0041546",
@@ -24060,7 +24437,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 11
+    "games_played": 12
   },
   {
     "player_id": "00-0041550",
@@ -24086,7 +24463,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 2
+    "games_played": 3
   },
   {
     "player_id": "00-0041554",
@@ -24099,7 +24476,7 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 4
+    "games_played": 5
   },
   {
     "player_id": "00-0041556",
@@ -24134,11 +24511,11 @@
     "team": "CHI",
     "passing_yards": 0.0,
     "rushing_yards": 0.0,
-    "receiving_yards": 10.7,
-    "receptions": 0.9,
-    "targets": 1.1,
+    "receiving_yards": 13.2,
+    "receptions": 1.4,
+    "targets": 1.6,
     "carries": 0.0,
-    "games_played": 7
+    "games_played": 8
   },
   {
     "player_id": "00-0041559",
@@ -24216,7 +24593,7 @@
     "receptions": 0.0,
     "targets": 0.2,
     "carries": 0.0,
-    "games_played": 5
+    "games_played": 6
   },
   {
     "player_id": "00-0041581",
@@ -24229,6 +24606,6 @@
     "receptions": 0.0,
     "targets": 0.0,
     "carries": 0.0,
-    "games_played": 8
+    "games_played": 9
   }
 ]
