@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "week": 13,
-  "generated_at_utc": "2026-12-06T08:28:35.764161+00:00",
-  "generated_at_pt": "2026-12-06 00:28:35 PST (PT)",
+  "generated_at_utc": "2026-12-06T22:18:22.665641+00:00",
+  "generated_at_pt": "2026-12-06 14:18:22 PST (PT)",
   "source": "nflverse injuries and weekly rosters",
   "predictions_file": "docs/data/latest_predictions.json",
   "predictions_unchanged": true,
