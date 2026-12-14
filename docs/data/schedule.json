@@ -1,170 +1,5 @@
 [
   {
-    "game_id": "2026_13_KC_LA",
-    "season": 2026,
-    "week": 13,
-    "game_type": "REG",
-    "gameday": "2026-12-03",
-    "away_team": "KC",
-    "home_team": "LA",
-    "away_score": 17.0,
-    "home_score": 10.0
-  },
-  {
-    "game_id": "2026_13_DET_ATL",
-    "season": 2026,
-    "week": 13,
-    "game_type": "REG",
-    "gameday": "2026-12-06",
-    "away_team": "DET",
-    "home_team": "ATL",
-    "away_score": 20.0,
-    "home_score": 12.0
-  },
-  {
-    "game_id": "2026_13_JAX_CHI",
-    "season": 2026,
-    "week": 13,
-    "game_type": "REG",
-    "gameday": "2026-12-06",
-    "away_team": "JAX",
-    "home_team": "CHI",
-    "away_score": 9.0,
-    "home_score": 27.0
-  },
-  {
-    "game_id": "2026_13_CIN_CLE",
-    "season": 2026,
-    "week": 13,
-    "game_type": "REG",
-    "gameday": "2026-12-06",
-    "away_team": "CIN",
-    "home_team": "CLE",
-    "away_score": 10.0,
-    "home_score": 27.0
-  },
-  {
-    "game_id": "2026_13_GB_NO",
-    "season": 2026,
-    "week": 13,
-    "game_type": "REG",
-    "gameday": "2026-12-06",
-    "away_team": "GB",
-    "home_team": "NO",
-    "away_score": 33.0,
-    "home_score": 20.0
-  },
-  {
-    "game_id": "2026_13_SF_NYG",
-    "season": 2026,
-    "week": 13,
-    "game_type": "REG",
-    "gameday": "2026-12-06",
-    "away_team": "SF",
-    "home_team": "NYG",
-    "away_score": 33.0,
-    "home_score": 23.0
-  },
-  {
-    "game_id": "2026_13_LAC_TB",
-    "season": 2026,
-    "week": 13,
-    "game_type": "REG",
-    "gameday": "2026-12-06",
-    "away_team": "LAC",
-    "home_team": "TB",
-    "away_score": 12.0,
-    "home_score": 20.0
-  },
-  {
-    "game_id": "2026_13_WAS_TEN",
-    "season": 2026,
-    "week": 13,
-    "game_type": "REG",
-    "gameday": "2026-12-06",
-    "away_team": "WAS",
-    "home_team": "TEN",
-    "away_score": 20.0,
-    "home_score": 27.0
-  },
-  {
-    "game_id": "2026_13_PHI_ARI",
-    "season": 2026,
-    "week": 13,
-    "game_type": "REG",
-    "gameday": "2026-12-06",
-    "away_team": "PHI",
-    "home_team": "ARI",
-    "away_score": NaN,
-    "home_score": NaN
-  },
-  {
-    "game_id": "2026_13_MIA_DEN",
-    "season": 2026,
-    "week": 13,
-    "game_type": "REG",
-    "gameday": "2026-12-06",
-    "away_team": "MIA",
-    "home_team": "DEN",
-    "away_score": NaN,
-    "home_score": NaN
-  },
-  {
-    "game_id": "2026_13_CAR_MIN",
-    "season": 2026,
-    "week": 13,
-    "game_type": "REG",
-    "gameday": "2026-12-06",
-    "away_team": "CAR",
-    "home_team": "MIN",
-    "away_score": NaN,
-    "home_score": NaN
-  },
-  {
-    "game_id": "2026_13_BUF_NE",
-    "season": 2026,
-    "week": 13,
-    "game_type": "REG",
-    "gameday": "2026-12-06",
-    "away_team": "BUF",
-    "home_team": "NE",
-    "away_score": NaN,
-    "home_score": NaN
-  },
-  {
-    "game_id": "2026_13_HOU_PIT",
-    "season": 2026,
-    "week": 13,
-    "game_type": "REG",
-    "gameday": "2026-12-06",
-    "away_team": "HOU",
-    "home_team": "PIT",
-    "away_score": NaN,
-    "home_score": NaN
-  },
-  {
-    "game_id": "2026_13_DAL_SEA",
-    "season": 2026,
-    "week": 13,
-    "game_type": "REG",
-    "gameday": "2026-12-07",
-    "away_team": "DAL",
-    "home_team": "SEA",
-    "away_score": NaN,
-    "home_score": NaN
-  },
-  {
-    "game_id": "2026_14_MIN_NE",
-    "season": 2026,
-    "week": 14,
-    "game_type": "REG",
-    "gameday": "2026-12-10",
-    "away_team": "MIN",
-    "home_team": "NE",
-    "away_score": NaN,
-    "home_score": NaN
-  },
-  {
     "game_id": "2026_14_TB_BAL",
     "season": 2026,
     "week": 14,
@@ -172,8 +7,8 @@
     "gameday": "2026-12-13",
     "away_team": "TB",
     "home_team": "BAL",
-    "away_score": NaN,
-    "home_score": NaN
+    "away_score": 33.0,
+    "home_score": 32.0
   },
   {
     "game_id": "2026_14_NO_CAR",
@@ -183,8 +18,8 @@
     "gameday": "2026-12-13",
     "away_team": "NO",
     "home_team": "CAR",
-    "away_score": NaN,
-    "home_score": NaN
+    "away_score": 35.0,
+    "home_score": 52.0
   },
   {
     "game_id": "2026_14_ATL_CLE",
@@ -194,8 +29,8 @@
     "gameday": "2026-12-13",
     "away_team": "ATL",
     "home_team": "CLE",
-    "away_score": NaN,
-    "home_score": NaN
+    "away_score": 13.0,
+    "home_score": 27.0
   },
   {
     "game_id": "2026_14_TEN_DET",
@@ -205,8 +40,8 @@
     "gameday": "2026-12-13",
     "away_team": "TEN",
     "home_team": "DET",
-    "away_score": NaN,
-    "home_score": NaN
+    "away_score": 24.0,
+    "home_score": 31.0
   },
   {
     "game_id": "2026_14_CHI_MIA",
@@ -216,8 +51,8 @@
     "gameday": "2026-12-13",
     "away_team": "CHI",
     "home_team": "MIA",
-    "away_score": NaN,
-    "home_score": NaN
+    "away_score": 29.0,
+    "home_score": 23.0
   },
   {
     "game_id": "2026_14_DEN_NYJ",
@@ -227,8 +62,8 @@
     "gameday": "2026-12-13",
     "away_team": "DEN",
     "home_team": "NYJ",
-    "away_score": NaN,
-    "home_score": NaN
+    "away_score": 24.0,
+    "home_score": 22.0
   },
   {
     "game_id": "2026_14_IND_PHI",
@@ -238,8 +73,8 @@
     "gameday": "2026-12-13",
     "away_team": "IND",
     "home_team": "PHI",
-    "away_score": NaN,
-    "home_score": NaN
+    "away_score": 27.0,
+    "home_score": 0.0
   },
   {
     "game_id": "2026_14_HOU_WAS",
@@ -249,8 +84,8 @@
     "gameday": "2026-12-13",
     "away_team": "HOU",
     "home_team": "WAS",
-    "away_score": NaN,
-    "home_score": NaN
+    "away_score": 19.0,
+    "home_score": 22.0
   },
   {
     "game_id": "2026_14_LAC_LV",
@@ -260,8 +95,8 @@
     "gameday": "2026-12-13",
     "away_team": "LAC",
     "home_team": "LV",
-    "away_score": NaN,
-    "home_score": NaN
+    "away_score": 41.0,
+    "home_score": 18.0
   },
   {
     "game_id": "2026_14_KC_CIN",
@@ -271,8 +106,8 @@
     "gameday": "2026-12-13",
     "away_team": "KC",
     "home_team": "CIN",
-    "away_score": NaN,
-    "home_score": NaN
+    "away_score": 20.0,
+    "home_score": 30.0
   },
   {
     "game_id": "2026_14_NYG_SEA",
@@ -282,8 +117,8 @@
     "gameday": "2026-12-13",
     "away_team": "NYG",
     "home_team": "SEA",
-    "away_score": NaN,
-    "home_score": NaN
+    "away_score": 10.0,
+    "home_score": 38.0
   },
   {
     "game_id": "2026_14_LA_SF",
@@ -293,8 +128,8 @@
     "gameday": "2026-12-13",
     "away_team": "LA",
     "home_team": "SF",
-    "away_score": NaN,
-    "home_score": NaN
+    "away_score": 12.0,
+    "home_score": 27.0
   },
   {
     "game_id": "2026_14_BUF_GB",
@@ -304,6 +139,193 @@
     "gameday": "2026-12-13",
     "away_team": "BUF",
     "home_team": "GB",
+    "away_score": 40.0,
+    "home_score": 37.0
+  },
+  {
+    "game_id": "2026_14_PIT_JAX",
+    "season": 2026,
+    "week": 14,
+    "game_type": "REG",
+    "gameday": "2026-12-14",
+    "away_team": "PIT",
+    "home_team": "JAX",
+    "away_score": NaN,
+    "home_score": NaN
+  },
+  {
+    "game_id": "2026_15_SF_LAC",
+    "season": 2026,
+    "week": 15,
+    "game_type": "REG",
+    "gameday": "2026-12-17",
+    "away_team": "SF",
+    "home_team": "LAC",
+    "away_score": NaN,
+    "home_score": NaN
+  },
+  {
+    "game_id": "2026_15_SEA_PHI",
+    "season": 2026,
+    "week": 15,
+    "game_type": "REG",
+    "gameday": "2026-12-19",
+    "away_team": "SEA",
+    "home_team": "PHI",
+    "away_score": NaN,
+    "home_score": NaN
+  },
+  {
+    "game_id": "2026_15_CHI_BUF",
+    "season": 2026,
+    "week": 15,
+    "game_type": "REG",
+    "gameday": "2026-12-19",
+    "away_team": "CHI",
+    "home_team": "BUF",
+    "away_score": NaN,
+    "home_score": NaN
+  },
+  {
+    "game_id": "2026_15_CIN_CAR",
+    "season": 2026,
+    "week": 15,
+    "game_type": "REG",
+    "gameday": "2026-12-20",
+    "away_team": "CIN",
+    "home_team": "CAR",
+    "away_score": NaN,
+    "home_score": NaN
+  },
+  {
+    "game_id": "2026_15_MIA_GB",
+    "season": 2026,
+    "week": 15,
+    "game_type": "REG",
+    "gameday": "2026-12-20",
+    "away_team": "MIA",
+    "home_team": "GB",
+    "away_score": NaN,
+    "home_score": NaN
+  },
+  {
+    "game_id": "2026_15_JAX_HOU",
+    "season": 2026,
+    "week": 15,
+    "game_type": "REG",
+    "gameday": "2026-12-20",
+    "away_team": "JAX",
+    "home_team": "HOU",
+    "away_score": NaN,
+    "home_score": NaN
+  },
+  {
+    "game_id": "2026_15_CLE_NYG",
+    "season": 2026,
+    "week": 15,
+    "game_type": "REG",
+    "gameday": "2026-12-20",
+    "away_team": "CLE",
+    "home_team": "NYG",
+    "away_score": NaN,
+    "home_score": NaN
+  },
+  {
+    "game_id": "2026_15_BAL_PIT",
+    "season": 2026,
+    "week": 15,
+    "game_type": "REG",
+    "gameday": "2026-12-20",
+    "away_team": "BAL",
+    "home_team": "PIT",
+    "away_score": NaN,
+    "home_score": NaN
+  },
+  {
+    "game_id": "2026_15_NO_TB",
+    "season": 2026,
+    "week": 15,
+    "game_type": "REG",
+    "gameday": "2026-12-20",
+    "away_team": "NO",
+    "home_team": "TB",
+    "away_score": NaN,
+    "home_score": NaN
+  },
+  {
+    "game_id": "2026_15_IND_TEN",
+    "season": 2026,
+    "week": 15,
+    "game_type": "REG",
+    "gameday": "2026-12-20",
+    "away_team": "IND",
+    "home_team": "TEN",
+    "away_score": NaN,
+    "home_score": NaN
+  },
+  {
+    "game_id": "2026_15_ATL_WAS",
+    "season": 2026,
+    "week": 15,
+    "game_type": "REG",
+    "gameday": "2026-12-20",
+    "away_team": "ATL",
+    "home_team": "WAS",
+    "away_score": NaN,
+    "home_score": NaN
+  },
+  {
+    "game_id": "2026_15_NYJ_ARI",
+    "season": 2026,
+    "week": 15,
+    "game_type": "REG",
+    "gameday": "2026-12-20",
+    "away_team": "NYJ",
+    "home_team": "ARI",
+    "away_score": NaN,
+    "home_score": NaN
+  },
+  {
+    "game_id": "2026_15_DAL_LA",
+    "season": 2026,
+    "week": 15,
+    "game_type": "REG",
+    "gameday": "2026-12-20",
+    "away_team": "DAL",
+    "home_team": "LA",
+    "away_score": NaN,
+    "home_score": NaN
+  },
+  {
+    "game_id": "2026_15_DEN_LV",
+    "season": 2026,
+    "week": 15,
+    "game_type": "REG",
+    "gameday": "2026-12-20",
+    "away_team": "DEN",
+    "home_team": "LV",
+    "away_score": NaN,
+    "home_score": NaN
+  },
+  {
+    "game_id": "2026_15_DET_MIN",
+    "season": 2026,
+    "week": 15,
+    "game_type": "REG",
+    "gameday": "2026-12-20",
+    "away_team": "DET",
+    "home_team": "MIN",
+    "away_score": NaN,
+    "home_score": NaN
+  },
+  {
+    "game_id": "2026_15_NE_KC",
+    "season": 2026,
+    "week": 15,
+    "game_type": "REG",
+    "gameday": "2026-12-21",
+    "away_team": "NE",
+    "home_team": "KC",
     "away_score": NaN,
     "home_score": NaN
   }
