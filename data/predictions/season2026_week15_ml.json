@@ -1,0 +1,13 @@
+{
+  "season": 2026,
+  "week": 15,
+  "generated_at_utc": "2026-12-16T07:54:02.308534+00:00",
+  "generated_at_pt": "2026-12-15 23:54:02 PST (PT)",
+  "predictions_locked": true,
+  "locked_at": "2026-12-16T07:54:02.310637+00:00",
+  "model_type": "LightGBM_quantile_regression",
+  "row_count": 1002,
+  "player_count": 251,
+  "include_bench": false,
+  "locked_at_pt": "2026-12-15 23:54:02 PST (PT)"
+}

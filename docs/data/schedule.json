@@ -150,8 +150,8 @@
     "gameday": "2026-12-14",
     "away_team": "PIT",
     "home_team": "JAX",
-    "away_score": NaN,
-    "home_score": NaN
+    "away_score": 9.0,
+    "home_score": 27.0
   },
   {
     "game_id": "2026_15_SF_LAC",
