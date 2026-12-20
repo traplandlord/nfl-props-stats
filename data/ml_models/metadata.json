@@ -52,11 +52,11 @@
       "n_features": 41
     },
     "rushing_yards": {
-      "val_mae": 8.436504928751196,
-      "val_median_ae": 0.6497003452573612,
-      "coverage_80": 0.8301353261967279,
+      "val_mae": 8.434839441755946,
+      "val_median_ae": 0.64740099661095,
+      "coverage_80": 0.8301696284329564,
       "train_size": 28792,
-      "val_size": 4951,
+      "val_size": 4952,
       "n_features": 41
     },
     "touches": {

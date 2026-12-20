@@ -1434,9 +1434,9 @@
     "display_name": "Tanner Arkin",
     "position": "TE",
     "position_group": "TE",
-    "latest_team": "NE",
-    "status": "DEV",
-    "jersey_number": "84",
+    "latest_team": "GB",
+    "status": "ACT",
+    "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pdhondtfhvwdn5sojzw6",
     "espn_id": "4683308"
   },
@@ -1929,9 +1929,9 @@
     "display_name": "Mike Badgley",
     "position": "K",
     "position_group": "SPEC",
-    "latest_team": "BUF",
-    "status": "CUT",
-    "jersey_number": "32",
+    "latest_team": "PIT",
+    "status": "ACT",
+    "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vws2nawkkxxb8s82ny1s",
     "espn_id": "3123052"
   },
@@ -2323,10 +2323,10 @@
   {
     "gsis_id": "00-0038462",
     "display_name": "Keshawn Banks",
-    "position": "LB",
-    "position_group": "LB",
+    "position": "DE",
+    "position_group": "DL",
     "latest_team": "MIN",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/psqcg6omspml02ur6jlf",
     "espn_id": "4361508"
@@ -2513,7 +2513,7 @@
     "position": "LB",
     "position_group": "LB",
     "latest_team": "CLE",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bo9qthfxsf0yljhtsovr",
     "espn_id": "4035817"
@@ -3096,7 +3096,7 @@
     "position": "OT",
     "position_group": "OL",
     "latest_team": "DET",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dgul4jljoasida1h8tag",
     "espn_id": "15035"
@@ -4173,8 +4173,8 @@
     "display_name": "David Blay Jr.",
     "position": "DT",
     "position_group": "DL",
-    "latest_team": "LV",
-    "status": "CUT",
+    "latest_team": "TB",
+    "status": "DEV",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fnlazwet8rdmu4ynezor",
     "espn_id": "5150999"
@@ -4239,8 +4239,8 @@
     "display_name": "Jaydon Blue",
     "position": "RB",
     "position_group": "RB",
-    "latest_team": "PHI",
-    "status": "CUT",
+    "latest_team": "NO",
+    "status": "DEV",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/unb7f3lnt0ggohvovjpw",
     "espn_id": "4685279"
@@ -4834,7 +4834,7 @@
     "position": "TE",
     "position_group": "TE",
     "latest_team": "ARI",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": "44",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fgltulovm8ikekjc37om",
     "espn_id": "4366910"
@@ -5043,7 +5043,7 @@
     "position": "QB",
     "position_group": "QB",
     "latest_team": "JAX",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": "14",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ystkos8c5gnjtsgxg7vg",
     "espn_id": "4362260"
@@ -5054,7 +5054,7 @@
     "position": "WR",
     "position_group": "WR",
     "latest_team": "WAS",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": "86",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kr2pi6xguzj2ejtpvsnm",
     "espn_id": "4683111"
@@ -5428,7 +5428,7 @@
     "position": "DT",
     "position_group": "DL",
     "latest_team": "GB",
-    "status": "RES",
+    "status": "RSR",
     "jersey_number": "91",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lv56fxgmoabt9ecuu8eb",
     "espn_id": "4429136"
@@ -5615,7 +5615,7 @@
     "position": "DT",
     "position_group": "DL",
     "latest_team": "GB",
-    "status": "ACT",
+    "status": "RES",
     "jersey_number": "94",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ymjmzn6ayhfpkdrtydyd",
     "espn_id": "4373423"
@@ -5945,7 +5945,7 @@
     "position": "WR",
     "position_group": "WR",
     "latest_team": "WAS",
-    "status": "ACT",
+    "status": "RES",
     "jersey_number": "6",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/addv9eheok1jj7amfkpb",
     "espn_id": "4361577"
@@ -6274,9 +6274,9 @@
     "display_name": "Jarvis Brownlee Jr.",
     "position": "DB",
     "position_group": "DB",
-    "latest_team": "NYJ",
-    "status": "CUT",
-    "jersey_number": "2",
+    "latest_team": "NYG",
+    "status": "DEV",
+    "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/u9vm18mpoxmzhukikjy2",
     "espn_id": "4426817"
   },
@@ -6352,7 +6352,7 @@
     "position": "CB",
     "position_group": "DB",
     "latest_team": "CHI",
-    "status": "RES",
+    "status": "RSR",
     "jersey_number": "2",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yztfkekwoppjsrguknpn",
     "espn_id": "4239094"
@@ -6363,7 +6363,7 @@
     "position": "TE",
     "position_group": "TE",
     "latest_team": "IND",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/opgnzrczeavjmrib6cmp",
     "espn_id": "4040774"
@@ -6527,10 +6527,10 @@
     "display_name": "John Bullock",
     "position": "LB",
     "position_group": "LB",
-    "latest_team": "TB",
-    "status": "CUT",
-    "jersey_number": "57",
-    "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/myb1grpfohovodjjzdb6",
+    "latest_team": "HOU",
+    "status": "DEV",
+    "jersey_number": NaN,
+    "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/s1k4zct0clpt2rup9s0r",
     "espn_id": "4569563"
   },
   {
@@ -6671,7 +6671,7 @@
     "position": "ILB",
     "position_group": "LB",
     "latest_team": "CIN",
-    "status": "RES",
+    "status": "RSR",
     "jersey_number": "42",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uicl91cysjtnfqev9mjt",
     "espn_id": "3051746"
@@ -6759,7 +6759,7 @@
     "position": "SAF",
     "position_group": "DB",
     "latest_team": "MIA",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": "43",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vhrh8vnf5uhvfwuogjgx",
     "espn_id": "4429036"
@@ -8398,7 +8398,7 @@
     "position": "LB",
     "position_group": "LB",
     "latest_team": "TEN",
-    "status": "DEV",
+    "status": "CUT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ck9jwrry0obxuzrbzmeo",
     "espn_id": "4689804"
@@ -8706,7 +8706,7 @@
     "position": "DE",
     "position_group": "DL",
     "latest_team": "IND",
-    "status": "RSR",
+    "status": "ACT",
     "jersey_number": "72",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ql8um1hqwlr0ebiwclrl",
     "espn_id": "4240896"
@@ -9201,7 +9201,7 @@
     "position": "WR",
     "position_group": "WR",
     "latest_team": "ATL",
-    "status": "ACT",
+    "status": "CUT",
     "jersey_number": "88",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/v2voy9ptjslx6ivbufke",
     "espn_id": "4431210"
@@ -9806,7 +9806,7 @@
     "position": "RB",
     "position_group": "RB",
     "latest_team": "DAL",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ovzlcbe1osd6ugfxu55d",
     "espn_id": "4372519"
@@ -10169,7 +10169,7 @@
     "position": "WR",
     "position_group": "WR",
     "latest_team": "NO",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": "85",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/key7qkukzlgva9oz7k2r",
     "espn_id": "4426990"
@@ -10367,7 +10367,7 @@
     "position": "TE",
     "position_group": "TE",
     "latest_team": "MIN",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/e32gorf12yuyy6iyijt9",
     "espn_id": "4361112"
@@ -10499,7 +10499,7 @@
     "position": "TE",
     "position_group": "TE",
     "latest_team": "GB",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": "49",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/olsiufbauh2x6pshrygm",
     "espn_id": "4429466"
@@ -10741,7 +10741,7 @@
     "position": "CB",
     "position_group": "DB",
     "latest_team": "SEA",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": "37",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oxlhvcgepqjwzulh7yvz",
     "espn_id": "2094390"
@@ -11655,7 +11655,7 @@
     "position_group": "OL",
     "latest_team": "HOU",
     "status": "DEV",
-    "jersey_number": NaN,
+    "jersey_number": "73",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/da3gpuvmzfoc7tnn5nut",
     "espn_id": "4242229"
   },
@@ -11764,7 +11764,7 @@
     "position": "G",
     "position_group": "OL",
     "latest_team": "TEN",
-    "status": "ACT",
+    "status": "CUT",
     "jersey_number": "71",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/spkkyywtld1buffzxfe3",
     "espn_id": "4431252"
@@ -12446,7 +12446,7 @@
     "position": "WR",
     "position_group": "WR",
     "latest_team": "ARI",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zkmdppfkcxqn5iwlcsyy",
     "espn_id": "2579604"
@@ -13018,7 +13018,7 @@
     "position": "WR",
     "position_group": "WR",
     "latest_team": "BAL",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tj3t166iwsxbnyzxcyyl",
     "espn_id": "4039050"
@@ -13568,7 +13568,7 @@
     "position": "DT",
     "position_group": "DL",
     "latest_team": "WAS",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jlab8hsw5int8lkrevrg",
     "espn_id": "3052059"
@@ -14283,7 +14283,7 @@
     "position": "WR",
     "position_group": "WR",
     "latest_team": "PHI",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jlhjonsu8idqrcj6tune",
     "espn_id": "4362186"
@@ -15020,7 +15020,7 @@
     "position": "SAF",
     "position_group": "DB",
     "latest_team": "PIT",
-    "status": "DEV",
+    "status": "CUT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zwvgypmxdepwclfbylft",
     "espn_id": "5151810"
@@ -15109,7 +15109,7 @@
     "position_group": "WR",
     "latest_team": "NYG",
     "status": "DEV",
-    "jersey_number": NaN,
+    "jersey_number": "87",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/z31bqmrgzn9t5wsqtqoy",
     "espn_id": "4565297"
   },
@@ -15801,7 +15801,7 @@
     "position": "TE",
     "position_group": "TE",
     "latest_team": "CAR",
-    "status": "ACT",
+    "status": "RES",
     "jersey_number": "81",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nbn1wxlh6los4y2am3ro",
     "espn_id": "4034948"
@@ -16340,7 +16340,7 @@
     "position": "CB",
     "position_group": "DB",
     "latest_team": "IND",
-    "status": "ACT",
+    "status": "RES",
     "jersey_number": "1",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ldtu7q3djrliqzpsamzy",
     "espn_id": "4427250"
@@ -17891,8 +17891,8 @@
     "position": "G",
     "position_group": "OL",
     "latest_team": "NYG",
-    "status": "DEV",
-    "jersey_number": NaN,
+    "status": "ACT",
+    "jersey_number": "53",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/b8rtjagcsjnnwczsin7u",
     "espn_id": "4240548"
   },
@@ -18606,7 +18606,7 @@
     "position": "DT",
     "position_group": "DL",
     "latest_team": "PHI",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": "96",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ofalkqy1zcwgoggtgdlt",
     "espn_id": "4429731"
@@ -18749,7 +18749,7 @@
     "position": "SAF",
     "position_group": "DB",
     "latest_team": "TEN",
-    "status": "ACT",
+    "status": "CUT",
     "jersey_number": "41",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pinep24gdaa4uzt2zn3q",
     "espn_id": "4373320"
@@ -19244,7 +19244,7 @@
     "position": "SAF",
     "position_group": "DB",
     "latest_team": "DET",
-    "status": "RES",
+    "status": "RSR",
     "jersey_number": "12",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gndkodhyidctgvcqy1bk",
     "espn_id": "4569323"
@@ -19431,7 +19431,7 @@
     "position": "CB",
     "position_group": "DB",
     "latest_team": "IND",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": "33",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hnfpjatae3feakzaa7oo",
     "espn_id": "4685970"
@@ -19761,7 +19761,7 @@
     "position": "RB",
     "position_group": "RB",
     "latest_team": "CLE",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sxmy35xk4wv68irzlvur",
     "espn_id": "4372071"
@@ -20091,7 +20091,7 @@
     "position": "WR",
     "position_group": "WR",
     "latest_team": "WAS",
-    "status": "CUT",
+    "status": "DEV",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gtvkkadrxfzlj1qxshhx",
     "espn_id": "4689334"
@@ -20123,8 +20123,8 @@
     "display_name": "Charlie Heck",
     "position": "OT",
     "position_group": "OL",
-    "latest_team": "IND",
-    "status": "CUT",
+    "latest_team": "DET",
+    "status": "DEV",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eulb99amiypbfub5tgwy",
     "espn_id": "3895840"
@@ -20388,7 +20388,7 @@
     "position": "LB",
     "position_group": "LB",
     "latest_team": "BAL",
-    "status": "ACT",
+    "status": "RES",
     "jersey_number": "91",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ck1pofe4hwbbowzhb8uh",
     "espn_id": "3052743"
@@ -21499,7 +21499,7 @@
     "position": "RB",
     "position_group": "RB",
     "latest_team": "PIT",
-    "status": "ACT",
+    "status": "RES",
     "jersey_number": "21",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dyyclvfaagspov2ydf3i",
     "espn_id": "4037457"
@@ -21543,7 +21543,7 @@
     "position": "SAF",
     "position_group": "DB",
     "latest_team": "SEA",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": "43",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jsp0hmkbpzpc5emdgfgf",
     "espn_id": "4431145"
@@ -21664,7 +21664,7 @@
     "position": "CB",
     "position_group": "DB",
     "latest_team": "CAR",
-    "status": "RES",
+    "status": "RSR",
     "jersey_number": "8",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fmqur86wgh5craixy3yd",
     "espn_id": "4362847"
@@ -21939,7 +21939,7 @@
     "position": "OT",
     "position_group": "OL",
     "latest_team": "DET",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": "75",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tsgs1iyyfjxlfsletyss",
     "espn_id": "16076"
@@ -21994,7 +21994,7 @@
     "position": "C",
     "position_group": "OL",
     "latest_team": "NYG",
-    "status": "ACT",
+    "status": "RES",
     "jersey_number": "60",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/na1dcb82f0pahjtyipzw",
     "espn_id": "4426489"
@@ -22225,7 +22225,7 @@
     "position": "WR",
     "position_group": "WR",
     "latest_team": "DEN",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/otxrvkflhixz9akhmfqq",
     "espn_id": "4039057"
@@ -22258,7 +22258,7 @@
     "position": "DT",
     "position_group": "DL",
     "latest_team": "NO",
-    "status": "DEV",
+    "status": "CUT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ktz6tlcwfjukgpkvsxxg",
     "espn_id": "4577189"
@@ -22852,7 +22852,7 @@
     "position": "LB",
     "position_group": "LB",
     "latest_team": "BAL",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": "50",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kgf0y0szaf289d6ys8sy",
     "espn_id": "4426372"
@@ -23677,7 +23677,7 @@
     "position": "FS",
     "position_group": "DB",
     "latest_team": "LAC",
-    "status": "RSR",
+    "status": "ACT",
     "jersey_number": "3",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/z9au0ajgcwoeozfdu0ec",
     "espn_id": "3691739"
@@ -23754,7 +23754,7 @@
     "position": "LB",
     "position_group": "LB",
     "latest_team": "PHI",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": "50",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dhu2y8agagcv0nixplkj",
     "espn_id": "5165139"
@@ -24106,7 +24106,7 @@
     "position": "DB",
     "position_group": "DB",
     "latest_team": "BAL",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/e3tppqrhd6bpipfn2k4z",
     "espn_id": "2969961"
@@ -24413,8 +24413,8 @@
     "display_name": "Brandon Johnson",
     "position": "DB",
     "position_group": "DB",
-    "latest_team": "TB",
-    "status": "CUT",
+    "latest_team": "LA",
+    "status": "DEV",
     "jersey_number": NaN,
     "photo_url": "https://a.espncdn.com/i/headshots/nfl/players/full/4594338.png",
     "espn_id": "4594338"
@@ -25470,7 +25470,7 @@
     "position": "QB",
     "position_group": "QB",
     "latest_team": "ATL",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rocs8jdvjublqbwproy0",
     "espn_id": "3917792"
@@ -25536,7 +25536,7 @@
     "position": "CB",
     "position_group": "DB",
     "latest_team": "CHI",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lweacpqc2c7vb7rswsry",
     "espn_id": "4360203"
@@ -25657,7 +25657,7 @@
     "position": "DB",
     "position_group": "DB",
     "latest_team": "TEN",
-    "status": "CUT",
+    "status": "DEV",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mpymm7n7kqzml6hoqyfv",
     "espn_id": "4685145"
@@ -26185,7 +26185,7 @@
     "position": "RB",
     "position_group": "RB",
     "latest_team": "HOU",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": "25",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dfmute7vcxghlrgmx9ch",
     "espn_id": "4429939"
@@ -26635,8 +26635,8 @@
     "display_name": "Josh Kattus",
     "position": "TE",
     "position_group": "TE",
-    "latest_team": "CIN",
-    "status": "CUT",
+    "latest_team": "MIN",
+    "status": "DEV",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/brst2aehfeoku4g39ve0",
     "espn_id": "4819215"
@@ -26877,9 +26877,9 @@
     "display_name": "Anthony Kendall",
     "position": "CB",
     "position_group": "DB",
-    "latest_team": "BUF",
-    "status": "CUT",
-    "jersey_number": "30",
+    "latest_team": "IND",
+    "status": "DEV",
+    "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pkmxzrzcthvkfnrg3dp6",
     "espn_id": "5143279"
   },
@@ -27736,7 +27736,7 @@
     "position": "TE",
     "position_group": "TE",
     "latest_team": "GB",
-    "status": "ACT",
+    "status": "RES",
     "jersey_number": "85",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/n6vu44jbq31rydoaadaq",
     "espn_id": "4572680"
@@ -27813,7 +27813,7 @@
     "position": "DE",
     "position_group": "DL",
     "latest_team": "CHI",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": "59",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vodwlwccrszpn1rzhy1b",
     "espn_id": "4372463"
@@ -28264,7 +28264,7 @@
     "position": "TE",
     "position_group": "TE",
     "latest_team": "CHI",
-    "status": "RSR",
+    "status": "ACT",
     "jersey_number": "43",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/covr8dbdlcqwk0wfynit",
     "espn_id": "5150662"
@@ -28319,7 +28319,7 @@
     "position": "WR",
     "position_group": "WR",
     "latest_team": "BAL",
-    "status": "ACT",
+    "status": "CUT",
     "jersey_number": "82",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/k0olwdxot32da8syp0a2",
     "espn_id": "4877203"
@@ -28561,7 +28561,7 @@
     "position": "DE",
     "position_group": "DL",
     "latest_team": "IND",
-    "status": "ACT",
+    "status": "CUT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fv6hftu35bcjuenhupde",
     "espn_id": "3051911"
@@ -29463,7 +29463,7 @@
     "position": "DB",
     "position_group": "DB",
     "latest_team": "LA",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rwpmkpja2y5nhokh5utb",
     "espn_id": "4046536"
@@ -29496,7 +29496,7 @@
     "position": "K",
     "position_group": "SPEC",
     "latest_team": "BAL",
-    "status": "RSR",
+    "status": "ACT",
     "jersey_number": "33",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kbwixtntqevptepedhll",
     "espn_id": "4697745"
@@ -30255,7 +30255,7 @@
     "position": "TE",
     "position_group": "TE",
     "latest_team": "IND",
-    "status": "ACT",
+    "status": "RES",
     "jersey_number": "86",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eti1fo2pwyhiihzpxiqo",
     "espn_id": "4362523"
@@ -30453,7 +30453,7 @@
     "position": "LB",
     "position_group": "LB",
     "latest_team": "PIT",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/iulfjo62qs1q2uec0rxu",
     "espn_id": "4248899"
@@ -30804,9 +30804,9 @@
     "display_name": "Lance Mason",
     "position": "TE",
     "position_group": "TE",
-    "latest_team": "PIT",
-    "status": "CUT",
-    "jersey_number": "45",
+    "latest_team": "NE",
+    "status": "DEV",
+    "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/e0rzvcajpcfosxnmxj2j",
     "espn_id": "5097854"
   },
@@ -31487,7 +31487,7 @@
     "position": "OT",
     "position_group": "OL",
     "latest_team": "LA",
-    "status": "ACT",
+    "status": "RES",
     "jersey_number": "71",
     "photo_url": "https://static.www.nfl.com/image/private/f_auto,q_auto/league/v6l1ydwiawpfcldcb7if",
     "espn_id": "4426512"
@@ -31685,7 +31685,7 @@
     "position": "LB",
     "position_group": "LB",
     "latest_team": "NYJ",
-    "status": "RSR",
+    "status": "ACT",
     "jersey_number": "41",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/f7q3svwao4ca9a7k96kv",
     "espn_id": "4045299"
@@ -32125,7 +32125,7 @@
     "position": "TE",
     "position_group": "TE",
     "latest_team": "IND",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": "49",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/s8btr444jepywrmchvfx",
     "espn_id": "4036275"
@@ -32257,7 +32257,7 @@
     "position": "RB",
     "position_group": "RB",
     "latest_team": "LAC",
-    "status": "ACT",
+    "status": "DEV",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fqxfibzrwgg3xutf71fx",
     "espn_id": "4722893"
@@ -32268,7 +32268,7 @@
     "position": "C",
     "position_group": "OL",
     "latest_team": "DET",
-    "status": "ACT",
+    "status": "CUT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yiahyzi741suhypixaiu",
     "espn_id": "4429187"
@@ -33192,7 +33192,7 @@
     "position": "DT",
     "position_group": "DL",
     "latest_team": "DEN",
-    "status": "CUT",
+    "status": "DEV",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/e8l6rshuotsekspofejs",
     "espn_id": "4362524"
@@ -33566,7 +33566,7 @@
     "position": "OT",
     "position_group": "OL",
     "latest_team": "NYJ",
-    "status": "RES",
+    "status": "ACT",
     "jersey_number": "61",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uzx5l8f5dr6ejgw0xp7a",
     "espn_id": "4373656"
@@ -33962,7 +33962,7 @@
     "position": "WR",
     "position_group": "WR",
     "latest_team": "CAR",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": "83",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/iyawzolvibsds35fwapv",
     "espn_id": "4212909"
@@ -34347,7 +34347,7 @@
     "position": "C",
     "position_group": "OL",
     "latest_team": "DET",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jdstqkmytx1eycdnss8o",
     "espn_id": "4046165"
@@ -36470,7 +36470,7 @@
     "position": "RB",
     "position_group": "RB",
     "latest_team": "HOU",
-    "status": "DEV",
+    "status": "CUT",
     "jersey_number": "23",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bsm0k0jkytuiej2riudv",
     "espn_id": "2983509"
@@ -37020,7 +37020,7 @@
     "position": "CB",
     "position_group": "DB",
     "latest_team": "BAL",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/aqg1eu9fdnoqmaff8cb4",
     "espn_id": "3116175"
@@ -37042,7 +37042,7 @@
     "position": "WR",
     "position_group": "WR",
     "latest_team": "TEN",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": "8",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ytgf9lftpnc3hqg81vhj",
     "espn_id": "3916566"
@@ -37757,7 +37757,7 @@
     "position": "K",
     "position_group": "SPEC",
     "latest_team": "BAL",
-    "status": "ACT",
+    "status": "CUT",
     "jersey_number": "35",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zchvlpng7x36vn4ehncw",
     "espn_id": "4243371"
@@ -38482,9 +38482,9 @@
     "display_name": "Dell Pettus",
     "position": "SAF",
     "position_group": "DB",
-    "latest_team": "NE",
-    "status": "CUT",
-    "jersey_number": "24",
+    "latest_team": "BUF",
+    "status": "DEV",
+    "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tnupiluc7tjysge6pi4y",
     "espn_id": "4428232"
   },
@@ -39000,7 +39000,7 @@
     "position": "RB",
     "position_group": "RB",
     "latest_team": "HOU",
-    "status": "CUT",
+    "status": "DEV",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xljrjnk1wzpc4erpjdqx",
     "espn_id": NaN
@@ -40925,7 +40925,7 @@
     "position": "LB",
     "position_group": "LB",
     "latest_team": "LA",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/im8y1u3b8ptowjxz56en",
     "espn_id": "4258485"
@@ -41475,7 +41475,7 @@
     "position": "DB",
     "position_group": "DB",
     "latest_team": "TB",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": "36",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bgwp7cyxeadn8uzkyitj",
     "espn_id": "4566165"
@@ -41629,7 +41629,7 @@
     "position": "RB",
     "position_group": "RB",
     "latest_team": "ATL",
-    "status": "RES",
+    "status": "ACT",
     "jersey_number": "15",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bqcwmrneeghint7oh6x4",
     "espn_id": "4241474"
@@ -42553,7 +42553,7 @@
     "position": "LB",
     "position_group": "LB",
     "latest_team": "BAL",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": "56",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ayai0zgfxwglyzrjkmmx",
     "espn_id": "4433904"
@@ -42905,7 +42905,7 @@
     "position": "DE",
     "position_group": "DL",
     "latest_team": "IND",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jt2s0db4sognkfwjmzhg",
     "espn_id": "4243923"
@@ -43257,7 +43257,7 @@
     "position": "K",
     "position_group": "SPEC",
     "latest_team": "NYG",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xtbztjfp9xzrfn5ajkrw",
     "espn_id": "4566158"
@@ -43301,7 +43301,7 @@
     "position": "DT",
     "position_group": "DL",
     "latest_team": "DEN",
-    "status": "DEV",
+    "status": "CUT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ory67tgth5h9zjiriihh",
     "espn_id": "3121634"
@@ -43884,7 +43884,7 @@
     "position": "SAF",
     "position_group": "DB",
     "latest_team": "CHI",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://a.espncdn.com/i/headshots/nfl/players/full/4682641.png",
     "espn_id": "4682641"
@@ -44874,7 +44874,7 @@
     "position": "G",
     "position_group": "OL",
     "latest_team": "TEN",
-    "status": "RES",
+    "status": "ACT",
     "jersey_number": "77",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mmsoohfz1vovoavth0ns",
     "espn_id": "4429100"
@@ -45083,7 +45083,7 @@
     "position": "RB",
     "position_group": "RB",
     "latest_team": "DET",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jevnypgyk9xm7tcfldvi",
     "espn_id": "4432545"
@@ -45182,7 +45182,7 @@
     "position": "WR",
     "position_group": "WR",
     "latest_team": "DAL",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": "83",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xawxtpjdptmacbcqtlua",
     "espn_id": "4685110"
@@ -45567,7 +45567,7 @@
     "position": "DT",
     "position_group": "DL",
     "latest_team": "GB",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ostfxwczfjrn54bqtmtz",
     "espn_id": "4426347"
@@ -45578,7 +45578,7 @@
     "position": "DB",
     "position_group": "DB",
     "latest_team": "KC",
-    "status": "ACT",
+    "status": "RES",
     "jersey_number": "39",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ks6nnexhp5jftsjlt1ah",
     "espn_id": "5278708"
@@ -46006,9 +46006,9 @@
     "display_name": "Colby Sorsdal",
     "position": "G",
     "position_group": "OL",
-    "latest_team": "NO",
-    "status": "CUT",
-    "jersey_number": NaN,
+    "latest_team": "DET",
+    "status": "DEV",
+    "jersey_number": "74",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uewa3yfhev5xfmtxtwst",
     "espn_id": "4367775"
   },
@@ -46963,9 +46963,9 @@
     "display_name": "Pierre Strong",
     "position": "RB",
     "position_group": "RB",
-    "latest_team": "GB",
-    "status": "CUT",
-    "jersey_number": "22",
+    "latest_team": "PIT",
+    "status": "DEV",
+    "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/aa0nufst85vutgor1fqv",
     "espn_id": "4249836"
   },
@@ -47404,7 +47404,7 @@
     "position": "DT",
     "position_group": "DL",
     "latest_team": "MIA",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/umjd8s1lox97yq5cecon",
     "espn_id": "4695607"
@@ -47427,7 +47427,7 @@
     "position_group": "DL",
     "latest_team": "DET",
     "status": "DEV",
-    "jersey_number": NaN,
+    "jersey_number": "96",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/p4yu17gt0sx3vzraxsdn",
     "espn_id": "4361114"
   },
@@ -47723,7 +47723,7 @@
     "position": "CB",
     "position_group": "DB",
     "latest_team": "JAX",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": "32",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dag6regaijwshj8f1uyn",
     "espn_id": "4243332"
@@ -48526,7 +48526,7 @@
     "position": "WR",
     "position_group": "WR",
     "latest_team": "LV",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": "83",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cpwvsg6gi5iupwwgryrp",
     "espn_id": "4374187"
@@ -49230,7 +49230,7 @@
     "position": "P",
     "position_group": "SPEC",
     "latest_team": "TEN",
-    "status": "RES",
+    "status": "RSR",
     "jersey_number": "3",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/i29abfkwipi4d6v0sbpe",
     "espn_id": "3915398"
@@ -49351,7 +49351,7 @@
     "position": "OT",
     "position_group": "OL",
     "latest_team": "CHI",
-    "status": "ACT",
+    "status": "RES",
     "jersey_number": "75",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xjnksmbwipltv0hxz4qj",
     "espn_id": "4432595"
@@ -49582,7 +49582,7 @@
     "position": "K",
     "position_group": "SPEC",
     "latest_team": "KC",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": "42",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/thawkkxcbyuddwuidgb0",
     "espn_id": "15683"
@@ -51012,7 +51012,7 @@
     "position": "WR",
     "position_group": "WR",
     "latest_team": "BAL",
-    "status": "ACT",
+    "status": "RES",
     "jersey_number": "81",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/x3x3k5ispk44ms0f7vrv",
     "espn_id": "4696882"
@@ -51562,7 +51562,7 @@
     "position": "RB",
     "position_group": "RB",
     "latest_team": "MIA",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": "26",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oc9zhtjhrxq5vxr1qkak",
     "espn_id": "4248425"
@@ -52464,7 +52464,7 @@
     "position": "LB",
     "position_group": "LB",
     "latest_team": "CAR",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kew2dk2gtgrydvlzkuxa",
     "espn_id": "4567416"
@@ -52728,7 +52728,7 @@
     "position": "CB",
     "position_group": "DB",
     "latest_team": "BUF",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": "27",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uxwbh1qimnyieywlu6ic",
     "espn_id": "3042717"
@@ -52750,7 +52750,7 @@
     "position": "RB",
     "position_group": "RB",
     "latest_team": "NO",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uqfr1mk9ze3nemk03bm3",
     "espn_id": "4361777"
@@ -53135,7 +53135,7 @@
     "position": "CB",
     "position_group": "DB",
     "latest_team": "LA",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": NaN,
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vmakhsdcrjdtw0psgslj",
     "espn_id": "4567480"
@@ -53300,7 +53300,7 @@
     "position": "LB",
     "position_group": "LB",
     "latest_team": "TEN",
-    "status": "RES",
+    "status": "RSR",
     "jersey_number": "52",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/r31rpfa1ju3bqddeuhom",
     "espn_id": "4431613"
@@ -53850,7 +53850,7 @@
     "position": "QB",
     "position_group": "QB",
     "latest_team": "MIA",
-    "status": "RSR",
+    "status": "ACT",
     "jersey_number": "2",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/earybrx24kkhnk4innsw",
     "espn_id": "4242512"
@@ -53883,8 +53883,8 @@
     "position": "WR",
     "position_group": "WR",
     "latest_team": "DET",
-    "status": "DEV",
-    "jersey_number": NaN,
+    "status": "ACT",
+    "jersey_number": "80",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/esfxvl8f7kl9othclvl0",
     "espn_id": "4036335"
   },
@@ -54191,7 +54191,7 @@
     "position": "LB",
     "position_group": "LB",
     "latest_team": "PIT",
-    "status": "DEV",
+    "status": "ACT",
     "jersey_number": "53",
     "photo_url": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/o37zeltmbwwecuvk66xv",
     "espn_id": "4428909"
