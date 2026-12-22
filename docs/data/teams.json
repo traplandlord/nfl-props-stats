@@ -126,13 +126,6 @@
     "team_color2": "#ffc20e"
   },
   {
-    "team_abbr": "LAR",
-    "team_name": "Los Angeles Rams",
-    "team_logo_espn": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-    "team_color": "#003594",
-    "team_color2": "#FFD100"
-  },
-  {
     "team_abbr": "LV",
     "team_name": "Las Vegas Raiders",
     "team_logo_espn": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
@@ -182,13 +175,6 @@
     "team_color2": "#000000"
   },
   {
-    "team_abbr": "OAK",
-    "team_name": "Oakland Raiders",
-    "team_logo_espn": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
-    "team_color": "#000000",
-    "team_color2": "#A5ACAF"
-  },
-  {
     "team_abbr": "PHI",
     "team_name": "Philadelphia Eagles",
     "team_logo_espn": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
@@ -203,13 +189,6 @@
     "team_color2": "#FFB612"
   },
   {
-    "team_abbr": "SD",
-    "team_name": "San Diego Chargers",
-    "team_logo_espn": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
-    "team_color": "#007BC7",
-    "team_color2": "#ffc20e"
-  },
-  {
     "team_abbr": "SEA",
     "team_name": "Seattle Seahawks",
     "team_logo_espn": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
@@ -222,13 +201,6 @@
     "team_logo_espn": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
     "team_color": "#AA0000",
     "team_color2": "#B3995D"
-  },
-  {
-    "team_abbr": "STL",
-    "team_name": "St. Louis Rams",
-    "team_logo_espn": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-    "team_color": "#003594",
-    "team_color2": "#FFD100"
   },
   {
     "team_abbr": "TB",
