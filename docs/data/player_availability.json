@@ -1,12 +1,12 @@
 {
   "season": 2026,
   "week": 16,
-  "generated_at_utc": "2026-12-27T06:48:04.010993+00:00",
-  "generated_at_pt": "2026-12-26 22:48:04 PST (PT)",
+  "generated_at_utc": "2026-12-27T19:30:24.697438+00:00",
+  "generated_at_pt": "2026-12-27 11:30:24 PST (PT)",
   "source": "nflverse injuries and weekly rosters",
   "predictions_file": "docs/data/latest_predictions.json",
   "predictions_unchanged": true,
-  "unavailable_count": 13,
+  "unavailable_count": 15,
   "unavailable": [
     {
       "gsis_id": "00-0039577",
@@ -17,8 +17,8 @@
       "report_week": 16,
       "practice_status": "Did Not Participate In Practice",
       "carried_forward": false,
-      "roster_status": null,
-      "roster_status_description_abbr": null
+      "roster_status": "INA",
+      "roster_status_description_abbr": "A01"
     },
     {
       "gsis_id": "00-0038542",
@@ -29,8 +29,8 @@
       "report_week": 16,
       "practice_status": "Did Not Participate In Practice",
       "carried_forward": false,
-      "roster_status": null,
-      "roster_status_description_abbr": null
+      "roster_status": "INA",
+      "roster_status_description_abbr": "A01"
     },
     {
       "gsis_id": "00-0037238",
@@ -41,8 +41,20 @@
       "report_week": 16,
       "practice_status": "Limited Participation in Practice",
       "carried_forward": false,
-      "roster_status": null,
-      "roster_status_description_abbr": null
+      "roster_status": "INA",
+      "roster_status_description_abbr": "A01"
+    },
+    {
+      "gsis_id": "00-0038597",
+      "player_name": "Chase Brown",
+      "team": "CIN",
+      "availability": "inactive",
+      "report_status": null,
+      "report_week": null,
+      "practice_status": null,
+      "carried_forward": false,
+      "roster_status": "INA",
+      "roster_status_description_abbr": "A01"
     },
     {
       "gsis_id": "00-0039066",
@@ -65,8 +77,8 @@
       "report_week": 16,
       "practice_status": "Did Not Participate In Practice",
       "carried_forward": false,
-      "roster_status": null,
-      "roster_status_description_abbr": null
+      "roster_status": "RES",
+      "roster_status_description_abbr": "R01"
     },
     {
       "gsis_id": "00-0039398",
@@ -113,8 +125,20 @@
       "report_week": 16,
       "practice_status": "Did Not Participate In Practice",
       "carried_forward": false,
-      "roster_status": null,
-      "roster_status_description_abbr": null
+      "roster_status": "INA",
+      "roster_status_description_abbr": "A01"
+    },
+    {
+      "gsis_id": "00-0036894",
+      "player_name": "Pat Freiermuth",
+      "team": "PIT",
+      "availability": "out",
+      "report_status": "Out",
+      "report_week": 16,
+      "practice_status": "Did Not Participate In Practice",
+      "carried_forward": false,
+      "roster_status": "INA",
+      "roster_status_description_abbr": "A01"
     },
     {
       "gsis_id": "00-0039165",
